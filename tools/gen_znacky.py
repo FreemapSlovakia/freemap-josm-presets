@@ -14,7 +14,8 @@ Zdroj dát:
        (nwr(area.a)[name][shop]; nwr(area.a)[name][amenity]; nwr(area.a)[name][office]; ...); out tags;
      -> sk_names.tsv  (::type a ::id sú povinné – objekt býva v oboch exportoch, zlučuje sa podľa nich)
   2. name-suggestion-index – kanonické tagy značky:
-       https://cdn.jsdelivr.net/npm/name-suggestion-index@latest/dist/nsi.json
+       https://cdn.jsdelivr.net/npm/name-suggestion-index@latest/dist/json/nsi.json
+       (pozor: staré dist/nsi.json je zamrznuté na verzii 6.0 z 2025)
   3. Wikidata – brand:wikipedia (sitelink skwiki, inak cswiki/enwiki).
 
 Použitie: gen_znacky.py sk_brands.tsv nsi.json sk_names.tsv > Znacky.xml
@@ -187,7 +188,9 @@ def most(counter):
     return counter.most_common(1)[0][0] if counter else ''
 
 def main(tsv, nsi_path, names_tsv):
-    nsi = json.load(open(nsi_path))['nsi']
+    nsi_all = json.load(open(nsi_path))
+    nsi, nsi_ver = nsi_all['nsi'], nsi_all.get('_meta', {}).get('version', '?')
+    print(f'NSI {nsi_ver}', file=sys.stderr)
     rows = list(csv.DictReader(open(tsv), delimiter='\t'))
     cnt = collections.Counter()
     for x in rows:
@@ -310,7 +313,7 @@ def main(tsv, nsi_path, names_tsv):
       'tags from name-suggestion-index"')
     w('\tsk.shortdescription="Značky na Slovensku" sk.description="Bežné značky na Slovensku (obchody, banky, bankomaty, '
       'čerpacie stanice…); tagy podľa name-suggestion-index">')
-    w('<!-- Vygenerované skriptom tools/gen_znacky.py, ručne needitovať. -->')
+    w(f'<!-- Vygenerované skriptom tools/gen_znacky.py (NSI {nsi_ver}), ručne needitovať. -->')
     w('\t<chunk id="opening_hours">')
     w('\t\t<combo key="opening_hours" text="Opening Hours" sk.text="Otváracie hodiny" editable="true" '
       'values_sort="false" values_searchable="true">')

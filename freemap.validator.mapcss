@@ -271,37 +271,37 @@ meta {
 	group: tr("Freemap");
 }
 
-/* Delikateso [shop=gift] Q134271304 */
+/* Delikateso [shop=deli] Q134271304 */
 *["brand:wikidata"="Q134271304"][!brand][inside("SK")] {
-	throwWarning: tr("brand:wikidata=Q134271304 (Delikateso), ale chýba brand (predvoľba Značky › Potraviny › Delikateso (darčeky))");
+	throwWarning: tr("brand:wikidata=Q134271304 (Delikateso), ale chýba brand (predvoľba Značky › Potraviny › Delikateso (lahôdky))");
 	group: tr("Freemap");
 	fixAdd: "brand=Delikateso";
 }
 
-*[shop="gift"][name="Delikateso"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="gift"][name="Delikateso"][brand="Delikateso"][!"brand:wikidata"][inside("SK")] {
-	throwWarning: tr("„Delikateso“: chýba značka reťazca Delikateso (predvoľba Značky › Potraviny › Delikateso (darčeky))");
+*[shop="deli"][name="Delikateso"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="deli"][name="Delikateso"][brand="Delikateso"][!"brand:wikidata"][inside("SK")] {
+	throwWarning: tr("„Delikateso“: chýba značka reťazca Delikateso (predvoľba Značky › Potraviny › Delikateso (lahôdky))");
 	group: tr("Freemap");
 	fixAdd: "brand=Delikateso";
 	fixAdd: "brand:wikidata=Q134271304";
 }
 
-*[shop="gift"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Delikateso|Delikateso\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="gift"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Delikateso|Delikateso\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q134271304"][inside("SK")],
-*[shop="gift"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Delikateso|Delikateso\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Delikateso)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="gift"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Delikateso|Delikateso\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Delikateso)\s*$/]["brand:wikidata"="Q134271304"][inside("SK")] {
-	throwWarning: tr("name={0}: pre reťazec Delikateso stačí „Delikateso“ (predvoľba Značky › Potraviny › Delikateso (darčeky))", tag("name"));
+*[shop="deli"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Delikateso|Delikateso\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="deli"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Delikateso|Delikateso\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q134271304"][inside("SK")],
+*[shop="deli"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Delikateso|Delikateso\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Delikateso)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="deli"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Delikateso|Delikateso\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Delikateso)\s*$/]["brand:wikidata"="Q134271304"][inside("SK")] {
+	throwWarning: tr("name={0}: pre reťazec Delikateso stačí „Delikateso“ (predvoľba Značky › Potraviny › Delikateso (lahôdky))", tag("name"));
 	group: tr("Freemap");
 	fixAdd: "name=Delikateso";
 	fixAdd: "brand=Delikateso";
 	fixAdd: "brand:wikidata=Q134271304";
 }
 
-*[shop="gift"][name=~/(?iu)^\s*(Delikateso)\s*$/][name!="Delikateso"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="gift"][name=~/(?iu)^\s*(Delikateso)\s*$/][name!="Delikateso"][!brand]["brand:wikidata"="Q134271304"][inside("SK")],
-*[shop="gift"][name=~/(?iu)^\s*(Delikateso)\s*$/][name!="Delikateso"][brand=~/(?iu)^\s*(Delikateso)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="gift"][name=~/(?iu)^\s*(Delikateso)\s*$/][name!="Delikateso"][brand=~/(?iu)^\s*(Delikateso)\s*$/]["brand:wikidata"="Q134271304"][inside("SK")] {
-	throwWarning: tr("name={0} sa od predvoľby „Delikateso“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Potraviny › Delikateso (darčeky))", tag("name"));
+*[shop="deli"][name=~/(?iu)^\s*(Delikateso)\s*$/][name!="Delikateso"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="deli"][name=~/(?iu)^\s*(Delikateso)\s*$/][name!="Delikateso"][!brand]["brand:wikidata"="Q134271304"][inside("SK")],
+*[shop="deli"][name=~/(?iu)^\s*(Delikateso)\s*$/][name!="Delikateso"][brand=~/(?iu)^\s*(Delikateso)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="deli"][name=~/(?iu)^\s*(Delikateso)\s*$/][name!="Delikateso"][brand=~/(?iu)^\s*(Delikateso)\s*$/]["brand:wikidata"="Q134271304"][inside("SK")] {
+	throwWarning: tr("name={0} sa od predvoľby „Delikateso“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Potraviny › Delikateso (lahôdky))", tag("name"));
 	group: tr("Freemap");
 }
 
@@ -1747,34 +1747,6 @@ meta {
 	group: tr("Freemap");
 }
 
-/* Privatbanka [amenity=bank] Q12774628 */
-*[amenity="bank"][name="Privatbanka"][!brand][!"brand:wikidata"][inside("SK")],
-*[amenity="bank"][name="Privatbanka"][brand="Privatbanka"][!"brand:wikidata"][inside("SK")] {
-	throwWarning: tr("„Privatbanka“: chýba značka reťazca Privatbanka (predvoľba Značky › Banky a bankomaty › Privatbanka (banka))");
-	group: tr("Freemap");
-	fixAdd: "brand=Privatbanka";
-	fixAdd: "brand:wikidata=Q12774628";
-}
-
-*[amenity="bank"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Privatbanka|Privatbanka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
-*[amenity="bank"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Privatbanka|Privatbanka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q12774628"][inside("SK")],
-*[amenity="bank"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Privatbanka|Privatbanka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Privatbanka)\s*$/][!"brand:wikidata"][inside("SK")],
-*[amenity="bank"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Privatbanka|Privatbanka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Privatbanka)\s*$/]["brand:wikidata"="Q12774628"][inside("SK")] {
-	throwWarning: tr("name={0}: pre reťazec Privatbanka stačí „Privatbanka“ (predvoľba Značky › Banky a bankomaty › Privatbanka (banka))", tag("name"));
-	group: tr("Freemap");
-	fixAdd: "name=Privatbanka";
-	fixAdd: "brand=Privatbanka";
-	fixAdd: "brand:wikidata=Q12774628";
-}
-
-*[amenity="bank"][name=~/(?iu)^\s*(Privatbanka)\s*$/][name!="Privatbanka"][!brand][!"brand:wikidata"][inside("SK")],
-*[amenity="bank"][name=~/(?iu)^\s*(Privatbanka)\s*$/][name!="Privatbanka"][!brand]["brand:wikidata"="Q12774628"][inside("SK")],
-*[amenity="bank"][name=~/(?iu)^\s*(Privatbanka)\s*$/][name!="Privatbanka"][brand=~/(?iu)^\s*(Privatbanka)\s*$/][!"brand:wikidata"][inside("SK")],
-*[amenity="bank"][name=~/(?iu)^\s*(Privatbanka)\s*$/][name!="Privatbanka"][brand=~/(?iu)^\s*(Privatbanka)\s*$/]["brand:wikidata"="Q12774628"][inside("SK")] {
-	throwWarning: tr("name={0} sa od predvoľby „Privatbanka“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Banky a bankomaty › Privatbanka (banka))", tag("name"));
-	group: tr("Freemap");
-}
-
 /* Prvá stavebná sporiteľňa [amenity=bank] Q29054618 */
 *["brand:wikidata"="Q29054618"][!brand][inside("SK")] {
 	throwWarning: tr("brand:wikidata=Q29054618 (Prvá stavebná sporiteľňa), ale chýba brand (predvoľba Značky › Banky a bankomaty › Prvá stavebná sporiteľňa (banka))");
@@ -2053,64 +2025,64 @@ meta {
 	group: tr("Freemap");
 }
 
-/* Všeobecná úverová banka [amenity=atm] Q12778981 */
+/* VÚB banka [amenity=atm] Q12778981 */
 *["brand:wikidata"="Q12778981"][!brand][inside("SK")] {
-	throwWarning: tr("brand:wikidata=Q12778981 (Všeobecná úverová banka), ale chýba brand (predvoľba Značky › Banky a bankomaty › Všeobecná úverová banka (bankomat))");
+	throwWarning: tr("brand:wikidata=Q12778981 (VÚB banka), ale chýba brand (predvoľba Značky › Banky a bankomaty › VÚB banka (bankomat))");
 	group: tr("Freemap");
-	fixAdd: "brand=Všeobecná úverová banka";
+	fixAdd: "brand=VÚB banka";
 }
 
-*[amenity="atm"][name="Všeobecná úverová banka"][!brand][!"brand:wikidata"][inside("SK")],
-*[amenity="atm"][name="Všeobecná úverová banka"][brand="Všeobecná úverová banka"][!"brand:wikidata"][inside("SK")] {
-	throwWarning: tr("„Všeobecná úverová banka“: chýba značka reťazca Všeobecná úverová banka (predvoľba Značky › Banky a bankomaty › Všeobecná úverová banka (bankomat))");
+*[amenity="atm"][name="VÚB banka"][!brand][!"brand:wikidata"][inside("SK")],
+*[amenity="atm"][name="VÚB banka"][brand="VÚB banka"][!"brand:wikidata"][inside("SK")] {
+	throwWarning: tr("„VÚB banka“: chýba značka reťazca VÚB banka (predvoľba Značky › Banky a bankomaty › VÚB banka (bankomat))");
 	group: tr("Freemap");
-	fixAdd: "brand=Všeobecná úverová banka";
+	fixAdd: "brand=VÚB banka";
 	fixAdd: "brand:wikidata=Q12778981";
 }
 
-*[amenity="atm"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Všeobecná\s*úverová\s*banka|Všeobecná\s*úverová\s*banka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
-*[amenity="atm"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Všeobecná\s*úverová\s*banka|Všeobecná\s*úverová\s*banka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q12778981"][inside("SK")],
-*[amenity="atm"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Všeobecná\s*úverová\s*banka|Všeobecná\s*úverová\s*banka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Všeobecná\s*úverová\s*banka)\s*$/][!"brand:wikidata"][inside("SK")],
-*[amenity="atm"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Všeobecná\s*úverová\s*banka|Všeobecná\s*úverová\s*banka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Všeobecná\s*úverová\s*banka)\s*$/]["brand:wikidata"="Q12778981"][inside("SK")] {
-	throwWarning: tr("name={0}: pre reťazec Všeobecná úverová banka stačí „Všeobecná úverová banka“ (predvoľba Značky › Banky a bankomaty › Všeobecná úverová banka (bankomat))", tag("name"));
+*[amenity="atm"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*VÚB\s*banka|VÚB\s*banka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
+*[amenity="atm"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*VÚB\s*banka|VÚB\s*banka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q12778981"][inside("SK")],
+*[amenity="atm"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*VÚB\s*banka|VÚB\s*banka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(VÚB\s*banka)\s*$/][!"brand:wikidata"][inside("SK")],
+*[amenity="atm"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*VÚB\s*banka|VÚB\s*banka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(VÚB\s*banka)\s*$/]["brand:wikidata"="Q12778981"][inside("SK")] {
+	throwWarning: tr("name={0}: pre reťazec VÚB banka stačí „VÚB banka“ (predvoľba Značky › Banky a bankomaty › VÚB banka (bankomat))", tag("name"));
 	group: tr("Freemap");
-	fixAdd: "brand=Všeobecná úverová banka";
+	fixAdd: "brand=VÚB banka";
 	fixAdd: "brand:wikidata=Q12778981";
 }
 
-*[amenity="atm"][name=~/(?iu)^\s*(Všeobecná[\s-]*úverová[\s-]*banka)\s*$/][name!="Všeobecná úverová banka"][!brand][!"brand:wikidata"][inside("SK")],
-*[amenity="atm"][name=~/(?iu)^\s*(Všeobecná[\s-]*úverová[\s-]*banka)\s*$/][name!="Všeobecná úverová banka"][!brand]["brand:wikidata"="Q12778981"][inside("SK")],
-*[amenity="atm"][name=~/(?iu)^\s*(Všeobecná[\s-]*úverová[\s-]*banka)\s*$/][name!="Všeobecná úverová banka"][brand=~/(?iu)^\s*(Všeobecná[\s-]*úverová[\s-]*banka)\s*$/][!"brand:wikidata"][inside("SK")],
-*[amenity="atm"][name=~/(?iu)^\s*(Všeobecná[\s-]*úverová[\s-]*banka)\s*$/][name!="Všeobecná úverová banka"][brand=~/(?iu)^\s*(Všeobecná[\s-]*úverová[\s-]*banka)\s*$/]["brand:wikidata"="Q12778981"][inside("SK")] {
-	throwWarning: tr("name={0} sa od predvoľby „Všeobecná úverová banka“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Banky a bankomaty › Všeobecná úverová banka (bankomat))", tag("name"));
+*[amenity="atm"][name=~/(?iu)^\s*(VÚB[\s-]*banka)\s*$/][name!="VÚB banka"][!brand][!"brand:wikidata"][inside("SK")],
+*[amenity="atm"][name=~/(?iu)^\s*(VÚB[\s-]*banka)\s*$/][name!="VÚB banka"][!brand]["brand:wikidata"="Q12778981"][inside("SK")],
+*[amenity="atm"][name=~/(?iu)^\s*(VÚB[\s-]*banka)\s*$/][name!="VÚB banka"][brand=~/(?iu)^\s*(VÚB[\s-]*banka)\s*$/][!"brand:wikidata"][inside("SK")],
+*[amenity="atm"][name=~/(?iu)^\s*(VÚB[\s-]*banka)\s*$/][name!="VÚB banka"][brand=~/(?iu)^\s*(VÚB[\s-]*banka)\s*$/]["brand:wikidata"="Q12778981"][inside("SK")] {
+	throwWarning: tr("name={0} sa od predvoľby „VÚB banka“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Banky a bankomaty › VÚB banka (bankomat))", tag("name"));
 	group: tr("Freemap");
 }
 
-/* Všeobecná úverová banka [amenity=bank] Q12778981 */
-*[amenity="bank"][name="Všeobecná úverová banka"][!brand][!"brand:wikidata"][inside("SK")],
-*[amenity="bank"][name="Všeobecná úverová banka"][brand="Všeobecná úverová banka"][!"brand:wikidata"][inside("SK")] {
-	throwWarning: tr("„Všeobecná úverová banka“: chýba značka reťazca Všeobecná úverová banka (predvoľba Značky › Banky a bankomaty › Všeobecná úverová banka (banka))");
+/* VÚB banka [amenity=bank] Q12778981 */
+*[amenity="bank"][name="VÚB banka"][!brand][!"brand:wikidata"][inside("SK")],
+*[amenity="bank"][name="VÚB banka"][brand="VÚB banka"][!"brand:wikidata"][inside("SK")] {
+	throwWarning: tr("„VÚB banka“: chýba značka reťazca VÚB banka (predvoľba Značky › Banky a bankomaty › VÚB banka (banka))");
 	group: tr("Freemap");
-	fixAdd: "brand=Všeobecná úverová banka";
+	fixAdd: "brand=VÚB banka";
 	fixAdd: "brand:wikidata=Q12778981";
 }
 
-*[amenity="bank"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Všeobecná\s*úverová\s*banka|Všeobecná\s*úverová\s*banka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
-*[amenity="bank"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Všeobecná\s*úverová\s*banka|Všeobecná\s*úverová\s*banka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q12778981"][inside("SK")],
-*[amenity="bank"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Všeobecná\s*úverová\s*banka|Všeobecná\s*úverová\s*banka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Všeobecná\s*úverová\s*banka)\s*$/][!"brand:wikidata"][inside("SK")],
-*[amenity="bank"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Všeobecná\s*úverová\s*banka|Všeobecná\s*úverová\s*banka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Všeobecná\s*úverová\s*banka)\s*$/]["brand:wikidata"="Q12778981"][inside("SK")] {
-	throwWarning: tr("name={0}: pre reťazec Všeobecná úverová banka stačí „Všeobecná úverová banka“ (predvoľba Značky › Banky a bankomaty › Všeobecná úverová banka (banka))", tag("name"));
+*[amenity="bank"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*VÚB\s*banka|VÚB\s*banka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
+*[amenity="bank"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*VÚB\s*banka|VÚB\s*banka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q12778981"][inside("SK")],
+*[amenity="bank"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*VÚB\s*banka|VÚB\s*banka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(VÚB\s*banka)\s*$/][!"brand:wikidata"][inside("SK")],
+*[amenity="bank"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*VÚB\s*banka|VÚB\s*banka\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(VÚB\s*banka)\s*$/]["brand:wikidata"="Q12778981"][inside("SK")] {
+	throwWarning: tr("name={0}: pre reťazec VÚB banka stačí „VÚB banka“ (predvoľba Značky › Banky a bankomaty › VÚB banka (banka))", tag("name"));
 	group: tr("Freemap");
-	fixAdd: "name=Všeobecná úverová banka";
-	fixAdd: "brand=Všeobecná úverová banka";
+	fixAdd: "name=VÚB banka";
+	fixAdd: "brand=VÚB banka";
 	fixAdd: "brand:wikidata=Q12778981";
 }
 
-*[amenity="bank"][name=~/(?iu)^\s*(Všeobecná[\s-]*úverová[\s-]*banka)\s*$/][name!="Všeobecná úverová banka"][!brand][!"brand:wikidata"][inside("SK")],
-*[amenity="bank"][name=~/(?iu)^\s*(Všeobecná[\s-]*úverová[\s-]*banka)\s*$/][name!="Všeobecná úverová banka"][!brand]["brand:wikidata"="Q12778981"][inside("SK")],
-*[amenity="bank"][name=~/(?iu)^\s*(Všeobecná[\s-]*úverová[\s-]*banka)\s*$/][name!="Všeobecná úverová banka"][brand=~/(?iu)^\s*(Všeobecná[\s-]*úverová[\s-]*banka)\s*$/][!"brand:wikidata"][inside("SK")],
-*[amenity="bank"][name=~/(?iu)^\s*(Všeobecná[\s-]*úverová[\s-]*banka)\s*$/][name!="Všeobecná úverová banka"][brand=~/(?iu)^\s*(Všeobecná[\s-]*úverová[\s-]*banka)\s*$/]["brand:wikidata"="Q12778981"][inside("SK")] {
-	throwWarning: tr("name={0} sa od predvoľby „Všeobecná úverová banka“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Banky a bankomaty › Všeobecná úverová banka (banka))", tag("name"));
+*[amenity="bank"][name=~/(?iu)^\s*(VÚB[\s-]*banka)\s*$/][name!="VÚB banka"][!brand][!"brand:wikidata"][inside("SK")],
+*[amenity="bank"][name=~/(?iu)^\s*(VÚB[\s-]*banka)\s*$/][name!="VÚB banka"][!brand]["brand:wikidata"="Q12778981"][inside("SK")],
+*[amenity="bank"][name=~/(?iu)^\s*(VÚB[\s-]*banka)\s*$/][name!="VÚB banka"][brand=~/(?iu)^\s*(VÚB[\s-]*banka)\s*$/][!"brand:wikidata"][inside("SK")],
+*[amenity="bank"][name=~/(?iu)^\s*(VÚB[\s-]*banka)\s*$/][name!="VÚB banka"][brand=~/(?iu)^\s*(VÚB[\s-]*banka)\s*$/]["brand:wikidata"="Q12778981"][inside("SK")] {
+	throwWarning: tr("name={0} sa od predvoľby „VÚB banka“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Banky a bankomaty › VÚB banka (banka))", tag("name"));
 	group: tr("Freemap");
 }
 
@@ -2216,37 +2188,37 @@ meta {
 	group: tr("Freemap");
 }
 
-/* PLUS LEKÁREŇ [amenity=pharmacy] Q108369059 */
+/* Plus Lekáreň [amenity=pharmacy] Q108369059 */
 *["brand:wikidata"="Q108369059"][!brand][inside("SK")] {
-	throwWarning: tr("brand:wikidata=Q108369059 (PLUS LEKÁREŇ), ale chýba brand (predvoľba Značky › Lekárne › PLUS LEKÁREŇ)");
+	throwWarning: tr("brand:wikidata=Q108369059 (Plus Lekáreň), ale chýba brand (predvoľba Značky › Lekárne › Plus Lekáreň)");
 	group: tr("Freemap");
-	fixAdd: "brand=PLUS LEKÁREŇ";
+	fixAdd: "brand=Plus Lekáreň";
 }
 
-*[amenity="pharmacy"][name="PLUS LEKÁREŇ"][!brand][!"brand:wikidata"][inside("SK")],
-*[amenity="pharmacy"][name="PLUS LEKÁREŇ"][brand="PLUS LEKÁREŇ"][!"brand:wikidata"][inside("SK")] {
-	throwWarning: tr("„PLUS LEKÁREŇ“: chýba značka reťazca PLUS LEKÁREŇ (predvoľba Značky › Lekárne › PLUS LEKÁREŇ)");
+*[amenity="pharmacy"][name="Plus Lekáreň"][!brand][!"brand:wikidata"][inside("SK")],
+*[amenity="pharmacy"][name="Plus Lekáreň"][brand="Plus Lekáreň"][!"brand:wikidata"][inside("SK")] {
+	throwWarning: tr("„Plus Lekáreň“: chýba značka reťazca Plus Lekáreň (predvoľba Značky › Lekárne › Plus Lekáreň)");
 	group: tr("Freemap");
-	fixAdd: "brand=PLUS LEKÁREŇ";
+	fixAdd: "brand=Plus Lekáreň";
 	fixAdd: "brand:wikidata=Q108369059";
 }
 
-*[amenity="pharmacy"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*PLUS\s*LEKÁREŇ|PLUS\s*LEKÁREŇ\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
-*[amenity="pharmacy"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*PLUS\s*LEKÁREŇ|PLUS\s*LEKÁREŇ\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q108369059"][inside("SK")],
-*[amenity="pharmacy"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*PLUS\s*LEKÁREŇ|PLUS\s*LEKÁREŇ\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(PLUS\s*LEKÁREŇ)\s*$/][!"brand:wikidata"][inside("SK")],
-*[amenity="pharmacy"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*PLUS\s*LEKÁREŇ|PLUS\s*LEKÁREŇ\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(PLUS\s*LEKÁREŇ)\s*$/]["brand:wikidata"="Q108369059"][inside("SK")] {
-	throwWarning: tr("name={0}: pre reťazec PLUS LEKÁREŇ stačí „PLUS LEKÁREŇ“ (predvoľba Značky › Lekárne › PLUS LEKÁREŇ)", tag("name"));
+*[amenity="pharmacy"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Plus\s*Lekáreň|Plus\s*Lekáreň\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
+*[amenity="pharmacy"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Plus\s*Lekáreň|Plus\s*Lekáreň\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q108369059"][inside("SK")],
+*[amenity="pharmacy"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Plus\s*Lekáreň|Plus\s*Lekáreň\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Plus\s*Lekáreň)\s*$/][!"brand:wikidata"][inside("SK")],
+*[amenity="pharmacy"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Plus\s*Lekáreň|Plus\s*Lekáreň\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Plus\s*Lekáreň)\s*$/]["brand:wikidata"="Q108369059"][inside("SK")] {
+	throwWarning: tr("name={0}: pre reťazec Plus Lekáreň stačí „Plus Lekáreň“ (predvoľba Značky › Lekárne › Plus Lekáreň)", tag("name"));
 	group: tr("Freemap");
-	fixAdd: "name=PLUS LEKÁREŇ";
-	fixAdd: "brand=PLUS LEKÁREŇ";
+	fixAdd: "name=Plus Lekáreň";
+	fixAdd: "brand=Plus Lekáreň";
 	fixAdd: "brand:wikidata=Q108369059";
 }
 
-*[amenity="pharmacy"][name=~/(?iu)^\s*(PLUS[\s-]*LEKÁREŇ)\s*$/][name!="PLUS LEKÁREŇ"][!brand][!"brand:wikidata"][inside("SK")],
-*[amenity="pharmacy"][name=~/(?iu)^\s*(PLUS[\s-]*LEKÁREŇ)\s*$/][name!="PLUS LEKÁREŇ"][!brand]["brand:wikidata"="Q108369059"][inside("SK")],
-*[amenity="pharmacy"][name=~/(?iu)^\s*(PLUS[\s-]*LEKÁREŇ)\s*$/][name!="PLUS LEKÁREŇ"][brand=~/(?iu)^\s*(PLUS[\s-]*LEKÁREŇ)\s*$/][!"brand:wikidata"][inside("SK")],
-*[amenity="pharmacy"][name=~/(?iu)^\s*(PLUS[\s-]*LEKÁREŇ)\s*$/][name!="PLUS LEKÁREŇ"][brand=~/(?iu)^\s*(PLUS[\s-]*LEKÁREŇ)\s*$/]["brand:wikidata"="Q108369059"][inside("SK")] {
-	throwWarning: tr("name={0} sa od predvoľby „PLUS LEKÁREŇ“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Lekárne › PLUS LEKÁREŇ)", tag("name"));
+*[amenity="pharmacy"][name=~/(?iu)^\s*(Plus[\s-]*Lekáreň)\s*$/][name!="Plus Lekáreň"][!brand][!"brand:wikidata"][inside("SK")],
+*[amenity="pharmacy"][name=~/(?iu)^\s*(Plus[\s-]*Lekáreň)\s*$/][name!="Plus Lekáreň"][!brand]["brand:wikidata"="Q108369059"][inside("SK")],
+*[amenity="pharmacy"][name=~/(?iu)^\s*(Plus[\s-]*Lekáreň)\s*$/][name!="Plus Lekáreň"][brand=~/(?iu)^\s*(Plus[\s-]*Lekáreň)\s*$/][!"brand:wikidata"][inside("SK")],
+*[amenity="pharmacy"][name=~/(?iu)^\s*(Plus[\s-]*Lekáreň)\s*$/][name!="Plus Lekáreň"][brand=~/(?iu)^\s*(Plus[\s-]*Lekáreň)\s*$/]["brand:wikidata"="Q108369059"][inside("SK")] {
+	throwWarning: tr("name={0} sa od predvoľby „Plus Lekáreň“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Lekárne › Plus Lekáreň)", tag("name"));
 	group: tr("Freemap");
 }
 
@@ -3113,37 +3085,37 @@ meta {
 	group: tr("Freemap");
 }
 
-/* TOP Drogerie [shop=chemist] Q93429821 */
+/* Top drogéria [shop=chemist] Q93429821 */
 *["brand:wikidata"="Q93429821"][!brand][inside("SK")] {
-	throwWarning: tr("brand:wikidata=Q93429821 (TOP Drogerie), ale chýba brand (predvoľba Značky › Drogérie a kozmetika › TOP Drogerie (drogéria))");
+	throwWarning: tr("brand:wikidata=Q93429821 (Top drogéria), ale chýba brand (predvoľba Značky › Drogérie a kozmetika › Top drogéria (Slovensko) (drogéria))");
 	group: tr("Freemap");
-	fixAdd: "brand=TOP Drogerie";
+	fixAdd: "brand=Top drogéria";
 }
 
-*[shop="chemist"][name="TOP Drogerie"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="chemist"][name="TOP Drogerie"][brand="TOP Drogerie"][!"brand:wikidata"][inside("SK")] {
-	throwWarning: tr("„TOP Drogerie“: chýba značka reťazca TOP Drogerie (predvoľba Značky › Drogérie a kozmetika › TOP Drogerie (drogéria))");
+*[shop="chemist"][name="Top drogéria"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="chemist"][name="Top drogéria"][brand="Top drogéria"][!"brand:wikidata"][inside("SK")] {
+	throwWarning: tr("„Top drogéria“: chýba značka reťazca Top drogéria (predvoľba Značky › Drogérie a kozmetika › Top drogéria (Slovensko) (drogéria))");
 	group: tr("Freemap");
-	fixAdd: "brand=TOP Drogerie";
+	fixAdd: "brand=Top drogéria";
 	fixAdd: "brand:wikidata=Q93429821";
 }
 
-*[shop="chemist"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*TOP\s*Drogerie|TOP\s*Drogerie\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="chemist"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*TOP\s*Drogerie|TOP\s*Drogerie\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q93429821"][inside("SK")],
-*[shop="chemist"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*TOP\s*Drogerie|TOP\s*Drogerie\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(TOP\s*Drogerie)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="chemist"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*TOP\s*Drogerie|TOP\s*Drogerie\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(TOP\s*Drogerie)\s*$/]["brand:wikidata"="Q93429821"][inside("SK")] {
-	throwWarning: tr("name={0}: pre reťazec TOP Drogerie stačí „TOP Drogerie“ (predvoľba Značky › Drogérie a kozmetika › TOP Drogerie (drogéria))", tag("name"));
+*[shop="chemist"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Top\s*drogéria|Top\s*drogéria\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="chemist"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Top\s*drogéria|Top\s*drogéria\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q93429821"][inside("SK")],
+*[shop="chemist"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Top\s*drogéria|Top\s*drogéria\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Top\s*drogéria)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="chemist"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Top\s*drogéria|Top\s*drogéria\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Top\s*drogéria)\s*$/]["brand:wikidata"="Q93429821"][inside("SK")] {
+	throwWarning: tr("name={0}: pre reťazec Top drogéria stačí „Top drogéria“ (predvoľba Značky › Drogérie a kozmetika › Top drogéria (Slovensko) (drogéria))", tag("name"));
 	group: tr("Freemap");
-	fixAdd: "name=TOP Drogerie";
-	fixAdd: "brand=TOP Drogerie";
+	fixAdd: "name=Top drogéria";
+	fixAdd: "brand=Top drogéria";
 	fixAdd: "brand:wikidata=Q93429821";
 }
 
-*[shop="chemist"][name=~/(?iu)^\s*(TOP[\s-]*Drogerie)\s*$/][name!="TOP Drogerie"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="chemist"][name=~/(?iu)^\s*(TOP[\s-]*Drogerie)\s*$/][name!="TOP Drogerie"][!brand]["brand:wikidata"="Q93429821"][inside("SK")],
-*[shop="chemist"][name=~/(?iu)^\s*(TOP[\s-]*Drogerie)\s*$/][name!="TOP Drogerie"][brand=~/(?iu)^\s*(TOP[\s-]*Drogerie)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="chemist"][name=~/(?iu)^\s*(TOP[\s-]*Drogerie)\s*$/][name!="TOP Drogerie"][brand=~/(?iu)^\s*(TOP[\s-]*Drogerie)\s*$/]["brand:wikidata"="Q93429821"][inside("SK")] {
-	throwWarning: tr("name={0} sa od predvoľby „TOP Drogerie“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Drogérie a kozmetika › TOP Drogerie (drogéria))", tag("name"));
+*[shop="chemist"][name=~/(?iu)^\s*(Top[\s-]*drogéria)\s*$/][name!="Top drogéria"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="chemist"][name=~/(?iu)^\s*(Top[\s-]*drogéria)\s*$/][name!="Top drogéria"][!brand]["brand:wikidata"="Q93429821"][inside("SK")],
+*[shop="chemist"][name=~/(?iu)^\s*(Top[\s-]*drogéria)\s*$/][name!="Top drogéria"][brand=~/(?iu)^\s*(Top[\s-]*drogéria)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="chemist"][name=~/(?iu)^\s*(Top[\s-]*drogéria)\s*$/][name!="Top drogéria"][brand=~/(?iu)^\s*(Top[\s-]*drogéria)\s*$/]["brand:wikidata"="Q93429821"][inside("SK")] {
+	throwWarning: tr("name={0} sa od predvoľby „Top drogéria“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Drogérie a kozmetika › Top drogéria (Slovensko) (drogéria))", tag("name"));
 	group: tr("Freemap");
 }
 
@@ -3623,37 +3595,37 @@ meta {
 	group: tr("Freemap");
 }
 
-/* OZETA [shop=clothes] Q116867769 */
+/* Ozeta [shop=clothes] Q116867769 */
 *["brand:wikidata"="Q116867769"][!brand][inside("SK")] {
-	throwWarning: tr("brand:wikidata=Q116867769 (OZETA), ale chýba brand (predvoľba Značky › Oblečenie a obuv › OZETA (oblečenie))");
+	throwWarning: tr("brand:wikidata=Q116867769 (Ozeta), ale chýba brand (predvoľba Značky › Oblečenie a obuv › Ozeta (oblečenie))");
 	group: tr("Freemap");
-	fixAdd: "brand=OZETA";
+	fixAdd: "brand=Ozeta";
 }
 
-*[shop="clothes"][name="OZETA"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="clothes"][name="OZETA"][brand="OZETA"][!"brand:wikidata"][inside("SK")] {
-	throwWarning: tr("„OZETA“: chýba značka reťazca OZETA (predvoľba Značky › Oblečenie a obuv › OZETA (oblečenie))");
+*[shop="clothes"][name="Ozeta"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="clothes"][name="Ozeta"][brand="Ozeta"][!"brand:wikidata"][inside("SK")] {
+	throwWarning: tr("„Ozeta“: chýba značka reťazca Ozeta (predvoľba Značky › Oblečenie a obuv › Ozeta (oblečenie))");
 	group: tr("Freemap");
-	fixAdd: "brand=OZETA";
+	fixAdd: "brand=Ozeta";
 	fixAdd: "brand:wikidata=Q116867769";
 }
 
-*[shop="clothes"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*OZETA|OZETA\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="clothes"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*OZETA|OZETA\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q116867769"][inside("SK")],
-*[shop="clothes"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*OZETA|OZETA\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(OZETA)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="clothes"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*OZETA|OZETA\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(OZETA)\s*$/]["brand:wikidata"="Q116867769"][inside("SK")] {
-	throwWarning: tr("name={0}: pre reťazec OZETA stačí „OZETA“ (predvoľba Značky › Oblečenie a obuv › OZETA (oblečenie))", tag("name"));
+*[shop="clothes"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Ozeta|Ozeta\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="clothes"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Ozeta|Ozeta\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q116867769"][inside("SK")],
+*[shop="clothes"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Ozeta|Ozeta\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Ozeta)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="clothes"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Ozeta|Ozeta\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Ozeta)\s*$/]["brand:wikidata"="Q116867769"][inside("SK")] {
+	throwWarning: tr("name={0}: pre reťazec Ozeta stačí „Ozeta“ (predvoľba Značky › Oblečenie a obuv › Ozeta (oblečenie))", tag("name"));
 	group: tr("Freemap");
-	fixAdd: "name=OZETA";
-	fixAdd: "brand=OZETA";
+	fixAdd: "name=Ozeta";
+	fixAdd: "brand=Ozeta";
 	fixAdd: "brand:wikidata=Q116867769";
 }
 
-*[shop="clothes"][name=~/(?iu)^\s*(OZETA)\s*$/][name!="OZETA"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="clothes"][name=~/(?iu)^\s*(OZETA)\s*$/][name!="OZETA"][!brand]["brand:wikidata"="Q116867769"][inside("SK")],
-*[shop="clothes"][name=~/(?iu)^\s*(OZETA)\s*$/][name!="OZETA"][brand=~/(?iu)^\s*(OZETA)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="clothes"][name=~/(?iu)^\s*(OZETA)\s*$/][name!="OZETA"][brand=~/(?iu)^\s*(OZETA)\s*$/]["brand:wikidata"="Q116867769"][inside("SK")] {
-	throwWarning: tr("name={0} sa od predvoľby „OZETA“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Oblečenie a obuv › OZETA (oblečenie))", tag("name"));
+*[shop="clothes"][name=~/(?iu)^\s*(Ozeta)\s*$/][name!="Ozeta"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="clothes"][name=~/(?iu)^\s*(Ozeta)\s*$/][name!="Ozeta"][!brand]["brand:wikidata"="Q116867769"][inside("SK")],
+*[shop="clothes"][name=~/(?iu)^\s*(Ozeta)\s*$/][name!="Ozeta"][brand=~/(?iu)^\s*(Ozeta)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="clothes"][name=~/(?iu)^\s*(Ozeta)\s*$/][name!="Ozeta"][brand=~/(?iu)^\s*(Ozeta)\s*$/]["brand:wikidata"="Q116867769"][inside("SK")] {
+	throwWarning: tr("name={0} sa od predvoľby „Ozeta“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Oblečenie a obuv › Ozeta (oblečenie))", tag("name"));
 	group: tr("Freemap");
 }
 
@@ -3848,37 +3820,37 @@ meta {
 	group: tr("Freemap");
 }
 
-/* TEXTILE house [shop=clothes] Q77878002 */
+/* Textile house [shop=clothes] Q77878002 */
 *["brand:wikidata"="Q77878002"][!brand][inside("SK")] {
-	throwWarning: tr("brand:wikidata=Q77878002 (TEXTILE house), ale chýba brand (predvoľba Značky › Oblečenie a obuv › TEXTILE house (oblečenie – second hand))");
+	throwWarning: tr("brand:wikidata=Q77878002 (Textile house), ale chýba brand (predvoľba Značky › Oblečenie a obuv › Textile house (oblečenie – second hand))");
 	group: tr("Freemap");
-	fixAdd: "brand=TEXTILE house";
+	fixAdd: "brand=Textile house";
 }
 
-*[shop="clothes"][name="TEXTILE house"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="clothes"][name="TEXTILE house"][brand="TEXTILE house"][!"brand:wikidata"][inside("SK")] {
-	throwWarning: tr("„TEXTILE house“: chýba značka reťazca TEXTILE house (predvoľba Značky › Oblečenie a obuv › TEXTILE house (oblečenie – second hand))");
+*[shop="clothes"][name="Textile house"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="clothes"][name="Textile house"][brand="Textile house"][!"brand:wikidata"][inside("SK")] {
+	throwWarning: tr("„Textile house“: chýba značka reťazca Textile house (predvoľba Značky › Oblečenie a obuv › Textile house (oblečenie – second hand))");
 	group: tr("Freemap");
-	fixAdd: "brand=TEXTILE house";
+	fixAdd: "brand=Textile house";
 	fixAdd: "brand:wikidata=Q77878002";
 }
 
-*[shop="clothes"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*TEXTILE\s*house|TEXTILE\s*house\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="clothes"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*TEXTILE\s*house|TEXTILE\s*house\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q77878002"][inside("SK")],
-*[shop="clothes"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*TEXTILE\s*house|TEXTILE\s*house\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(TEXTILE\s*house)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="clothes"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*TEXTILE\s*house|TEXTILE\s*house\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(TEXTILE\s*house)\s*$/]["brand:wikidata"="Q77878002"][inside("SK")] {
-	throwWarning: tr("name={0}: pre reťazec TEXTILE house stačí „TEXTILE house“ (predvoľba Značky › Oblečenie a obuv › TEXTILE house (oblečenie – second hand))", tag("name"));
+*[shop="clothes"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Textile\s*house|Textile\s*house\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="clothes"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Textile\s*house|Textile\s*house\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q77878002"][inside("SK")],
+*[shop="clothes"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Textile\s*house|Textile\s*house\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Textile\s*house)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="clothes"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Textile\s*house|Textile\s*house\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Textile\s*house)\s*$/]["brand:wikidata"="Q77878002"][inside("SK")] {
+	throwWarning: tr("name={0}: pre reťazec Textile house stačí „Textile house“ (predvoľba Značky › Oblečenie a obuv › Textile house (oblečenie – second hand))", tag("name"));
 	group: tr("Freemap");
-	fixAdd: "name=TEXTILE house";
-	fixAdd: "brand=TEXTILE house";
+	fixAdd: "name=Textile house";
+	fixAdd: "brand=Textile house";
 	fixAdd: "brand:wikidata=Q77878002";
 }
 
-*[shop="clothes"][name=~/(?iu)^\s*(TEXTILE[\s-]*house)\s*$/][name!="TEXTILE house"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="clothes"][name=~/(?iu)^\s*(TEXTILE[\s-]*house)\s*$/][name!="TEXTILE house"][!brand]["brand:wikidata"="Q77878002"][inside("SK")],
-*[shop="clothes"][name=~/(?iu)^\s*(TEXTILE[\s-]*house)\s*$/][name!="TEXTILE house"][brand=~/(?iu)^\s*(TEXTILE[\s-]*house)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="clothes"][name=~/(?iu)^\s*(TEXTILE[\s-]*house)\s*$/][name!="TEXTILE house"][brand=~/(?iu)^\s*(TEXTILE[\s-]*house)\s*$/]["brand:wikidata"="Q77878002"][inside("SK")] {
-	throwWarning: tr("name={0} sa od predvoľby „TEXTILE house“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Oblečenie a obuv › TEXTILE house (oblečenie – second hand))", tag("name"));
+*[shop="clothes"][name=~/(?iu)^\s*(Textile[\s-]*house)\s*$/][name!="Textile house"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="clothes"][name=~/(?iu)^\s*(Textile[\s-]*house)\s*$/][name!="Textile house"][!brand]["brand:wikidata"="Q77878002"][inside("SK")],
+*[shop="clothes"][name=~/(?iu)^\s*(Textile[\s-]*house)\s*$/][name!="Textile house"][brand=~/(?iu)^\s*(Textile[\s-]*house)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="clothes"][name=~/(?iu)^\s*(Textile[\s-]*house)\s*$/][name!="Textile house"][brand=~/(?iu)^\s*(Textile[\s-]*house)\s*$/]["brand:wikidata"="Q77878002"][inside("SK")] {
+	throwWarning: tr("name={0} sa od predvoľby „Textile house“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Oblečenie a obuv › Textile house (oblečenie – second hand))", tag("name"));
 	group: tr("Freemap");
 }
 
@@ -3984,37 +3956,37 @@ meta {
 	group: tr("Freemap");
 }
 
-/* HAGARD:HAL [shop=electrical] Q134268487 */
+/* Hagard:Hal [shop=electrical] Q134268487 */
 *["brand:wikidata"="Q134268487"][!brand][inside("SK")] {
-	throwWarning: tr("brand:wikidata=Q134268487 (HAGARD:HAL), ale chýba brand (predvoľba Značky › Elektro a telefóny › HAGARD:HAL (elektroinštalačný materiál))");
+	throwWarning: tr("brand:wikidata=Q134268487 (Hagard:Hal), ale chýba brand (predvoľba Značky › Elektro a telefóny › Hagard:Hal (elektroinštalačný materiál))");
 	group: tr("Freemap");
-	fixAdd: "brand=HAGARD:HAL";
+	fixAdd: "brand=Hagard:Hal";
 }
 
-*[shop="electrical"][name="HAGARD:HAL"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="electrical"][name="HAGARD:HAL"][brand="HAGARD:HAL"][!"brand:wikidata"][inside("SK")] {
-	throwWarning: tr("„HAGARD:HAL“: chýba značka reťazca HAGARD:HAL (predvoľba Značky › Elektro a telefóny › HAGARD:HAL (elektroinštalačný materiál))");
+*[shop="electrical"][name="Hagard:Hal"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="electrical"][name="Hagard:Hal"][brand="Hagard:Hal"][!"brand:wikidata"][inside("SK")] {
+	throwWarning: tr("„Hagard:Hal“: chýba značka reťazca Hagard:Hal (predvoľba Značky › Elektro a telefóny › Hagard:Hal (elektroinštalačný materiál))");
 	group: tr("Freemap");
-	fixAdd: "brand=HAGARD:HAL";
+	fixAdd: "brand=Hagard:Hal";
 	fixAdd: "brand:wikidata=Q134268487";
 }
 
-*[shop="electrical"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*HAGARD[:]HAL|HAGARD[:]HAL\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="electrical"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*HAGARD[:]HAL|HAGARD[:]HAL\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q134268487"][inside("SK")],
-*[shop="electrical"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*HAGARD[:]HAL|HAGARD[:]HAL\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(HAGARD[:]HAL)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="electrical"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*HAGARD[:]HAL|HAGARD[:]HAL\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(HAGARD[:]HAL)\s*$/]["brand:wikidata"="Q134268487"][inside("SK")] {
-	throwWarning: tr("name={0}: pre reťazec HAGARD:HAL stačí „HAGARD:HAL“ (predvoľba Značky › Elektro a telefóny › HAGARD:HAL (elektroinštalačný materiál))", tag("name"));
+*[shop="electrical"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Hagard[:]Hal|Hagard[:]Hal\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="electrical"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Hagard[:]Hal|Hagard[:]Hal\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q134268487"][inside("SK")],
+*[shop="electrical"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Hagard[:]Hal|Hagard[:]Hal\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Hagard[:]Hal)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="electrical"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Hagard[:]Hal|Hagard[:]Hal\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Hagard[:]Hal)\s*$/]["brand:wikidata"="Q134268487"][inside("SK")] {
+	throwWarning: tr("name={0}: pre reťazec Hagard:Hal stačí „Hagard:Hal“ (predvoľba Značky › Elektro a telefóny › Hagard:Hal (elektroinštalačný materiál))", tag("name"));
 	group: tr("Freemap");
-	fixAdd: "name=HAGARD:HAL";
-	fixAdd: "brand=HAGARD:HAL";
+	fixAdd: "name=Hagard:Hal";
+	fixAdd: "brand=Hagard:Hal";
 	fixAdd: "brand:wikidata=Q134268487";
 }
 
-*[shop="electrical"][name=~/(?iu)^\s*(HAGARD[:]?\s*HAL)\s*$/][name!="HAGARD:HAL"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="electrical"][name=~/(?iu)^\s*(HAGARD[:]?\s*HAL)\s*$/][name!="HAGARD:HAL"][!brand]["brand:wikidata"="Q134268487"][inside("SK")],
-*[shop="electrical"][name=~/(?iu)^\s*(HAGARD[:]?\s*HAL)\s*$/][name!="HAGARD:HAL"][brand=~/(?iu)^\s*(HAGARD[:]?\s*HAL)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="electrical"][name=~/(?iu)^\s*(HAGARD[:]?\s*HAL)\s*$/][name!="HAGARD:HAL"][brand=~/(?iu)^\s*(HAGARD[:]?\s*HAL)\s*$/]["brand:wikidata"="Q134268487"][inside("SK")] {
-	throwWarning: tr("name={0} sa od predvoľby „HAGARD:HAL“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Elektro a telefóny › HAGARD:HAL (elektroinštalačný materiál))", tag("name"));
+*[shop="electrical"][name=~/(?iu)^\s*(Hagard[:]?\s*Hal)\s*$/][name!="Hagard:Hal"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="electrical"][name=~/(?iu)^\s*(Hagard[:]?\s*Hal)\s*$/][name!="Hagard:Hal"][!brand]["brand:wikidata"="Q134268487"][inside("SK")],
+*[shop="electrical"][name=~/(?iu)^\s*(Hagard[:]?\s*Hal)\s*$/][name!="Hagard:Hal"][brand=~/(?iu)^\s*(Hagard[:]?\s*Hal)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="electrical"][name=~/(?iu)^\s*(Hagard[:]?\s*Hal)\s*$/][name!="Hagard:Hal"][brand=~/(?iu)^\s*(Hagard[:]?\s*Hal)\s*$/]["brand:wikidata"="Q134268487"][inside("SK")] {
+	throwWarning: tr("name={0} sa od predvoľby „Hagard:Hal“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Elektro a telefóny › Hagard:Hal (elektroinštalačný materiál))", tag("name"));
 	group: tr("Freemap");
 }
 
@@ -4619,14 +4591,14 @@ meta {
 
 /* Kooperativa [office=insurance] Q96129121 */
 *["brand:wikidata"="Q96129121"][!brand][inside("SK")] {
-	throwWarning: tr("brand:wikidata=Q96129121 (Kooperativa), ale chýba brand (predvoľba Značky › Poisťovne › Kooperativa)");
+	throwWarning: tr("brand:wikidata=Q96129121 (Kooperativa), ale chýba brand (predvoľba Značky › Poisťovne › Kooperativa (Slovensko))");
 	group: tr("Freemap");
 	fixAdd: "brand=Kooperativa";
 }
 
 *[office="insurance"][name="Kooperativa"][!brand][!"brand:wikidata"][inside("SK")],
 *[office="insurance"][name="Kooperativa"][brand="Kooperativa"][!"brand:wikidata"][inside("SK")] {
-	throwWarning: tr("„Kooperativa“: chýba značka reťazca Kooperativa (predvoľba Značky › Poisťovne › Kooperativa)");
+	throwWarning: tr("„Kooperativa“: chýba značka reťazca Kooperativa (predvoľba Značky › Poisťovne › Kooperativa (Slovensko))");
 	group: tr("Freemap");
 	fixAdd: "brand=Kooperativa";
 	fixAdd: "brand:wikidata=Q96129121";
@@ -4636,7 +4608,7 @@ meta {
 *[office="insurance"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Kooperativa|Kooperativa\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q96129121"][inside("SK")],
 *[office="insurance"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Kooperativa|Kooperativa\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Kooperativa)\s*$/][!"brand:wikidata"][inside("SK")],
 *[office="insurance"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Kooperativa|Kooperativa\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Kooperativa)\s*$/]["brand:wikidata"="Q96129121"][inside("SK")] {
-	throwWarning: tr("name={0}: pre reťazec Kooperativa stačí „Kooperativa“ (predvoľba Značky › Poisťovne › Kooperativa)", tag("name"));
+	throwWarning: tr("name={0}: pre reťazec Kooperativa stačí „Kooperativa“ (predvoľba Značky › Poisťovne › Kooperativa (Slovensko))", tag("name"));
 	group: tr("Freemap");
 	fixAdd: "name=Kooperativa";
 	fixAdd: "brand=Kooperativa";
@@ -4647,7 +4619,7 @@ meta {
 *[office="insurance"][name=~/(?iu)^\s*(Kooperativa)\s*$/][name!="Kooperativa"][!brand]["brand:wikidata"="Q96129121"][inside("SK")],
 *[office="insurance"][name=~/(?iu)^\s*(Kooperativa)\s*$/][name!="Kooperativa"][brand=~/(?iu)^\s*(Kooperativa)\s*$/][!"brand:wikidata"][inside("SK")],
 *[office="insurance"][name=~/(?iu)^\s*(Kooperativa)\s*$/][name!="Kooperativa"][brand=~/(?iu)^\s*(Kooperativa)\s*$/]["brand:wikidata"="Q96129121"][inside("SK")] {
-	throwWarning: tr("name={0} sa od predvoľby „Kooperativa“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Poisťovne › Kooperativa)", tag("name"));
+	throwWarning: tr("name={0} sa od predvoľby „Kooperativa“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Poisťovne › Kooperativa (Slovensko))", tag("name"));
 	group: tr("Freemap");
 }
 
@@ -4823,14 +4795,14 @@ meta {
 
 /* AAA Auto [shop=car] Q10359961 */
 *["brand:wikidata"="Q10359961"][!brand][inside("SK")] {
-	throwWarning: tr("brand:wikidata=Q10359961 (AAA Auto), ale chýba brand (predvoľba Značky › Auto › AAA Auto (autobazár/predajca))");
+	throwWarning: tr("brand:wikidata=Q10359961 (AAA Auto), ale chýba brand (predvoľba Značky › Auto › AAA Auto (autobazár/predajca – second hand))");
 	group: tr("Freemap");
 	fixAdd: "brand=AAA Auto";
 }
 
 *[shop="car"][name="AAA Auto"][!brand][!"brand:wikidata"][inside("SK")],
 *[shop="car"][name="AAA Auto"][brand="AAA Auto"][!"brand:wikidata"][inside("SK")] {
-	throwWarning: tr("„AAA Auto“: chýba značka reťazca AAA Auto (predvoľba Značky › Auto › AAA Auto (autobazár/predajca))");
+	throwWarning: tr("„AAA Auto“: chýba značka reťazca AAA Auto (predvoľba Značky › Auto › AAA Auto (autobazár/predajca – second hand))");
 	group: tr("Freemap");
 	fixAdd: "brand=AAA Auto";
 	fixAdd: "brand:wikidata=Q10359961";
@@ -4840,7 +4812,7 @@ meta {
 *[shop="car"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*AAA\s*Auto|AAA\s*Auto\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q10359961"][inside("SK")],
 *[shop="car"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*AAA\s*Auto|AAA\s*Auto\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(AAA\s*Auto)\s*$/][!"brand:wikidata"][inside("SK")],
 *[shop="car"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*AAA\s*Auto|AAA\s*Auto\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(AAA\s*Auto)\s*$/]["brand:wikidata"="Q10359961"][inside("SK")] {
-	throwWarning: tr("name={0}: pre reťazec AAA Auto stačí „AAA Auto“ (predvoľba Značky › Auto › AAA Auto (autobazár/predajca))", tag("name"));
+	throwWarning: tr("name={0}: pre reťazec AAA Auto stačí „AAA Auto“ (predvoľba Značky › Auto › AAA Auto (autobazár/predajca – second hand))", tag("name"));
 	group: tr("Freemap");
 	fixAdd: "name=AAA Auto";
 	fixAdd: "brand=AAA Auto";
@@ -4851,7 +4823,7 @@ meta {
 *[shop="car"][name=~/(?iu)^\s*(AAA[\s-]*Auto)\s*$/][name!="AAA Auto"][!brand]["brand:wikidata"="Q10359961"][inside("SK")],
 *[shop="car"][name=~/(?iu)^\s*(AAA[\s-]*Auto)\s*$/][name!="AAA Auto"][brand=~/(?iu)^\s*(AAA[\s-]*Auto)\s*$/][!"brand:wikidata"][inside("SK")],
 *[shop="car"][name=~/(?iu)^\s*(AAA[\s-]*Auto)\s*$/][name!="AAA Auto"][brand=~/(?iu)^\s*(AAA[\s-]*Auto)\s*$/]["brand:wikidata"="Q10359961"][inside("SK")] {
-	throwWarning: tr("name={0} sa od predvoľby „AAA Auto“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Auto › AAA Auto (autobazár/predajca))", tag("name"));
+	throwWarning: tr("name={0} sa od predvoľby „AAA Auto“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Auto › AAA Auto (autobazár/predajca – second hand))", tag("name"));
 	group: tr("Freemap");
 }
 
@@ -5393,30 +5365,30 @@ meta {
 	fixAdd: "brand=Fokus očná optika";
 }
 
-*[shop="optician"][name="Fokus"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="optician"][name="Fokus"][brand="Fokus očná optika"][!"brand:wikidata"][inside("SK")] {
-	throwWarning: tr("„Fokus“: chýba značka reťazca Fokus očná optika (predvoľba Značky › Ostatné obchody › Fokus očná optika (optika))");
+*[shop="optician"][name="Fokus očná optika"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="optician"][name="Fokus očná optika"][brand="Fokus očná optika"][!"brand:wikidata"][inside("SK")] {
+	throwWarning: tr("„Fokus očná optika“: chýba značka reťazca Fokus očná optika (predvoľba Značky › Ostatné obchody › Fokus očná optika (optika))");
 	group: tr("Freemap");
 	fixAdd: "brand=Fokus očná optika";
 	fixAdd: "brand:wikidata=Q96140720";
 }
 
-*[shop="optician"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Fokus|Fokus\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="optician"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Fokus|Fokus\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q96140720"][inside("SK")],
-*[shop="optician"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Fokus|Fokus\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Fokus\s*očná\s*optika)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="optician"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Fokus|Fokus\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Fokus\s*očná\s*optika)\s*$/]["brand:wikidata"="Q96140720"][inside("SK")] {
-	throwWarning: tr("name={0}: pre reťazec Fokus očná optika stačí „Fokus“ (predvoľba Značky › Ostatné obchody › Fokus očná optika (optika))", tag("name"));
+*[shop="optician"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Fokus\s*očná\s*optika|Fokus\s*očná\s*optika\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="optician"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Fokus\s*očná\s*optika|Fokus\s*očná\s*optika\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q96140720"][inside("SK")],
+*[shop="optician"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Fokus\s*očná\s*optika|Fokus\s*očná\s*optika\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Fokus\s*očná\s*optika)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="optician"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Fokus\s*očná\s*optika|Fokus\s*očná\s*optika\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Fokus\s*očná\s*optika)\s*$/]["brand:wikidata"="Q96140720"][inside("SK")] {
+	throwWarning: tr("name={0}: pre reťazec Fokus očná optika stačí „Fokus očná optika“ (predvoľba Značky › Ostatné obchody › Fokus očná optika (optika))", tag("name"));
 	group: tr("Freemap");
-	fixAdd: "name=Fokus";
+	fixAdd: "name=Fokus očná optika";
 	fixAdd: "brand=Fokus očná optika";
 	fixAdd: "brand:wikidata=Q96140720";
 }
 
-*[shop="optician"][name=~/(?iu)^\s*(Fokus)\s*$/][name!="Fokus"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="optician"][name=~/(?iu)^\s*(Fokus)\s*$/][name!="Fokus"][!brand]["brand:wikidata"="Q96140720"][inside("SK")],
-*[shop="optician"][name=~/(?iu)^\s*(Fokus)\s*$/][name!="Fokus"][brand=~/(?iu)^\s*(Fokus[\s-]*očná[\s-]*optika)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="optician"][name=~/(?iu)^\s*(Fokus)\s*$/][name!="Fokus"][brand=~/(?iu)^\s*(Fokus[\s-]*očná[\s-]*optika)\s*$/]["brand:wikidata"="Q96140720"][inside("SK")] {
-	throwWarning: tr("name={0} sa od predvoľby „Fokus“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Ostatné obchody › Fokus očná optika (optika))", tag("name"));
+*[shop="optician"][name=~/(?iu)^\s*(Fokus[\s-]*očná[\s-]*optika)\s*$/][name!="Fokus očná optika"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="optician"][name=~/(?iu)^\s*(Fokus[\s-]*očná[\s-]*optika)\s*$/][name!="Fokus očná optika"][!brand]["brand:wikidata"="Q96140720"][inside("SK")],
+*[shop="optician"][name=~/(?iu)^\s*(Fokus[\s-]*očná[\s-]*optika)\s*$/][name!="Fokus očná optika"][brand=~/(?iu)^\s*(Fokus[\s-]*očná[\s-]*optika)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="optician"][name=~/(?iu)^\s*(Fokus[\s-]*očná[\s-]*optika)\s*$/][name!="Fokus očná optika"][brand=~/(?iu)^\s*(Fokus[\s-]*očná[\s-]*optika)\s*$/]["brand:wikidata"="Q96140720"][inside("SK")] {
+	throwWarning: tr("name={0} sa od predvoľby „Fokus očná optika“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Ostatné obchody › Fokus očná optika (optika))", tag("name"));
 	group: tr("Freemap");
 }
 
@@ -5454,37 +5426,99 @@ meta {
 	group: tr("Freemap");
 }
 
-/* GECO [shop=newsagent] Q58206631 */
+/* Geco [shop=tobacco] Q58206631 */
 *["brand:wikidata"="Q58206631"][!brand][inside("SK")] {
-	throwWarning: tr("brand:wikidata=Q58206631 (GECO), ale chýba brand (predvoľba Značky › Ostatné obchody › GECO (trafika))");
+	throwWarning: tr("brand:wikidata=Q58206631 (Geco), ale chýba brand (predvoľba Značky › Ostatné obchody › Geco (tabak))");
 	group: tr("Freemap");
-	fixAdd: "brand=GECO";
+	fixAdd: "brand=Geco";
 }
 
-*[shop="newsagent"][name="GECO"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="newsagent"][name="GECO"][brand="GECO"][!"brand:wikidata"][inside("SK")] {
-	throwWarning: tr("„GECO“: chýba značka reťazca GECO (predvoľba Značky › Ostatné obchody › GECO (trafika))");
+*[shop="tobacco"][name="Geco"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="tobacco"][name="Geco"][brand="Geco"][!"brand:wikidata"][inside("SK")] {
+	throwWarning: tr("„Geco“: chýba značka reťazca Geco (predvoľba Značky › Ostatné obchody › Geco (tabak))");
 	group: tr("Freemap");
-	fixAdd: "brand=GECO";
+	fixAdd: "brand=Geco";
 	fixAdd: "brand:wikidata=Q58206631";
 }
 
-*[shop="newsagent"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*GECO|GECO\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="newsagent"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*GECO|GECO\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q58206631"][inside("SK")],
-*[shop="newsagent"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*GECO|GECO\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(GECO)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="newsagent"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*GECO|GECO\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(GECO)\s*$/]["brand:wikidata"="Q58206631"][inside("SK")] {
-	throwWarning: tr("name={0}: pre reťazec GECO stačí „GECO“ (predvoľba Značky › Ostatné obchody › GECO (trafika))", tag("name"));
+*[shop="tobacco"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Geco|Geco\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="tobacco"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Geco|Geco\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q58206631"][inside("SK")],
+*[shop="tobacco"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Geco|Geco\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Geco)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="tobacco"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Geco|Geco\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Geco)\s*$/]["brand:wikidata"="Q58206631"][inside("SK")] {
+	throwWarning: tr("name={0}: pre reťazec Geco stačí „Geco“ (predvoľba Značky › Ostatné obchody › Geco (tabak))", tag("name"));
 	group: tr("Freemap");
-	fixAdd: "name=GECO";
-	fixAdd: "brand=GECO";
+	fixAdd: "name=Geco";
+	fixAdd: "brand=Geco";
 	fixAdd: "brand:wikidata=Q58206631";
 }
 
-*[shop="newsagent"][name=~/(?iu)^\s*(GECO)\s*$/][name!="GECO"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="newsagent"][name=~/(?iu)^\s*(GECO)\s*$/][name!="GECO"][!brand]["brand:wikidata"="Q58206631"][inside("SK")],
-*[shop="newsagent"][name=~/(?iu)^\s*(GECO)\s*$/][name!="GECO"][brand=~/(?iu)^\s*(GECO)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="newsagent"][name=~/(?iu)^\s*(GECO)\s*$/][name!="GECO"][brand=~/(?iu)^\s*(GECO)\s*$/]["brand:wikidata"="Q58206631"][inside("SK")] {
-	throwWarning: tr("name={0} sa od predvoľby „GECO“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Ostatné obchody › GECO (trafika))", tag("name"));
+*[shop="tobacco"][name=~/(?iu)^\s*(Geco)\s*$/][name!="Geco"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="tobacco"][name=~/(?iu)^\s*(Geco)\s*$/][name!="Geco"][!brand]["brand:wikidata"="Q58206631"][inside("SK")],
+*[shop="tobacco"][name=~/(?iu)^\s*(Geco)\s*$/][name!="Geco"][brand=~/(?iu)^\s*(Geco)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="tobacco"][name=~/(?iu)^\s*(Geco)\s*$/][name!="Geco"][brand=~/(?iu)^\s*(Geco)\s*$/]["brand:wikidata"="Q58206631"][inside("SK")] {
+	throwWarning: tr("name={0} sa od predvoľby „Geco“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Ostatné obchody › Geco (tabak))", tag("name"));
+	group: tr("Freemap");
+}
+
+/* GGT [shop=kiosk] Q110264693 */
+*["brand:wikidata"="Q110264693"][!brand][inside("SK")] {
+	throwWarning: tr("brand:wikidata=Q110264693 (GGT), ale chýba brand (predvoľba Značky › Ostatné obchody › GGT Tabak Press (stánok))");
+	group: tr("Freemap");
+	fixAdd: "brand=GGT";
+}
+
+*[shop="kiosk"][name="GGT Tabak Press"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="kiosk"][name="GGT Tabak Press"][brand="GGT"][!"brand:wikidata"][inside("SK")] {
+	throwWarning: tr("„GGT Tabak Press“: chýba značka reťazca GGT (predvoľba Značky › Ostatné obchody › GGT Tabak Press (stánok))");
+	group: tr("Freemap");
+	fixAdd: "brand=GGT";
+	fixAdd: "brand:wikidata=Q110264693";
+}
+
+*[shop="kiosk"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*GGT\s*Tabak\s*Press|GGT\s*Tabak\s*Press\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="kiosk"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*GGT\s*Tabak\s*Press|GGT\s*Tabak\s*Press\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q110264693"][inside("SK")],
+*[shop="kiosk"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*GGT\s*Tabak\s*Press|GGT\s*Tabak\s*Press\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(GGT)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="kiosk"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*GGT\s*Tabak\s*Press|GGT\s*Tabak\s*Press\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(GGT)\s*$/]["brand:wikidata"="Q110264693"][inside("SK")] {
+	throwWarning: tr("name={0}: pre reťazec GGT stačí „GGT Tabak Press“ (predvoľba Značky › Ostatné obchody › GGT Tabak Press (stánok))", tag("name"));
+	group: tr("Freemap");
+	fixAdd: "name=GGT Tabak Press";
+	fixAdd: "brand=GGT";
+	fixAdd: "brand:wikidata=Q110264693";
+}
+
+*[shop="kiosk"][name=~/(?iu)^\s*(GGT[\s-]*Tabak[\s-]*Press)\s*$/][name!="GGT Tabak Press"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="kiosk"][name=~/(?iu)^\s*(GGT[\s-]*Tabak[\s-]*Press)\s*$/][name!="GGT Tabak Press"][!brand]["brand:wikidata"="Q110264693"][inside("SK")],
+*[shop="kiosk"][name=~/(?iu)^\s*(GGT[\s-]*Tabak[\s-]*Press)\s*$/][name!="GGT Tabak Press"][brand=~/(?iu)^\s*(GGT)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="kiosk"][name=~/(?iu)^\s*(GGT[\s-]*Tabak[\s-]*Press)\s*$/][name!="GGT Tabak Press"][brand=~/(?iu)^\s*(GGT)\s*$/]["brand:wikidata"="Q110264693"][inside("SK")] {
+	throwWarning: tr("name={0} sa od predvoľby „GGT Tabak Press“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Ostatné obchody › GGT Tabak Press (stánok))", tag("name"));
+	group: tr("Freemap");
+}
+
+/* GGT [shop=tobacco] Q110264693 */
+*[shop="tobacco"][name="GGT Tabak Press"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="tobacco"][name="GGT Tabak Press"][brand="GGT"][!"brand:wikidata"][inside("SK")] {
+	throwWarning: tr("„GGT Tabak Press“: chýba značka reťazca GGT (predvoľba Značky › Ostatné obchody › GGT Tabak Press (tabak))");
+	group: tr("Freemap");
+	fixAdd: "brand=GGT";
+	fixAdd: "brand:wikidata=Q110264693";
+}
+
+*[shop="tobacco"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*GGT\s*Tabak\s*Press|GGT\s*Tabak\s*Press\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="tobacco"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*GGT\s*Tabak\s*Press|GGT\s*Tabak\s*Press\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q110264693"][inside("SK")],
+*[shop="tobacco"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*GGT\s*Tabak\s*Press|GGT\s*Tabak\s*Press\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(GGT)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="tobacco"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*GGT\s*Tabak\s*Press|GGT\s*Tabak\s*Press\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(GGT)\s*$/]["brand:wikidata"="Q110264693"][inside("SK")] {
+	throwWarning: tr("name={0}: pre reťazec GGT stačí „GGT Tabak Press“ (predvoľba Značky › Ostatné obchody › GGT Tabak Press (tabak))", tag("name"));
+	group: tr("Freemap");
+	fixAdd: "name=GGT Tabak Press";
+	fixAdd: "brand=GGT";
+	fixAdd: "brand:wikidata=Q110264693";
+}
+
+*[shop="tobacco"][name=~/(?iu)^\s*(GGT[\s-]*Tabak[\s-]*Press)\s*$/][name!="GGT Tabak Press"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="tobacco"][name=~/(?iu)^\s*(GGT[\s-]*Tabak[\s-]*Press)\s*$/][name!="GGT Tabak Press"][!brand]["brand:wikidata"="Q110264693"][inside("SK")],
+*[shop="tobacco"][name=~/(?iu)^\s*(GGT[\s-]*Tabak[\s-]*Press)\s*$/][name!="GGT Tabak Press"][brand=~/(?iu)^\s*(GGT)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="tobacco"][name=~/(?iu)^\s*(GGT[\s-]*Tabak[\s-]*Press)\s*$/][name!="GGT Tabak Press"][brand=~/(?iu)^\s*(GGT)\s*$/]["brand:wikidata"="Q110264693"][inside("SK")] {
+	throwWarning: tr("name={0} sa od predvoľby „GGT Tabak Press“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Ostatné obchody › GGT Tabak Press (tabak))", tag("name"));
 	group: tr("Freemap");
 }
 
@@ -5883,37 +5917,37 @@ meta {
 	group: tr("Freemap");
 }
 
-/* Mountfield [shop=garden_centre] Q21180783 */
+/* Mountfield [shop=groundskeeping] Q21180783 */
 *["brand:wikidata"="Q21180783"][!brand][inside("SK")] {
-	throwWarning: tr("brand:wikidata=Q21180783 (Mountfield), ale chýba brand (predvoľba Značky › Ostatné obchody › Mountfield (záhradné centrum))");
+	throwWarning: tr("brand:wikidata=Q21180783 (Mountfield), ale chýba brand (predvoľba Značky › Ostatné obchody › Mountfield (záhradná technika))");
 	group: tr("Freemap");
 	fixAdd: "brand=Mountfield";
 }
 
-*[shop="garden_centre"][name="Mountfield"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="garden_centre"][name="Mountfield"][brand="Mountfield"][!"brand:wikidata"][inside("SK")] {
-	throwWarning: tr("„Mountfield“: chýba značka reťazca Mountfield (predvoľba Značky › Ostatné obchody › Mountfield (záhradné centrum))");
+*[shop="groundskeeping"][name="Mountfield"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="groundskeeping"][name="Mountfield"][brand="Mountfield"][!"brand:wikidata"][inside("SK")] {
+	throwWarning: tr("„Mountfield“: chýba značka reťazca Mountfield (predvoľba Značky › Ostatné obchody › Mountfield (záhradná technika))");
 	group: tr("Freemap");
 	fixAdd: "brand=Mountfield";
 	fixAdd: "brand:wikidata=Q21180783";
 }
 
-*[shop="garden_centre"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Mountfield|Mountfield\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="garden_centre"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Mountfield|Mountfield\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q21180783"][inside("SK")],
-*[shop="garden_centre"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Mountfield|Mountfield\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Mountfield)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="garden_centre"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Mountfield|Mountfield\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Mountfield)\s*$/]["brand:wikidata"="Q21180783"][inside("SK")] {
-	throwWarning: tr("name={0}: pre reťazec Mountfield stačí „Mountfield“ (predvoľba Značky › Ostatné obchody › Mountfield (záhradné centrum))", tag("name"));
+*[shop="groundskeeping"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Mountfield|Mountfield\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="groundskeeping"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Mountfield|Mountfield\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q21180783"][inside("SK")],
+*[shop="groundskeeping"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Mountfield|Mountfield\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Mountfield)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="groundskeeping"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Mountfield|Mountfield\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Mountfield)\s*$/]["brand:wikidata"="Q21180783"][inside("SK")] {
+	throwWarning: tr("name={0}: pre reťazec Mountfield stačí „Mountfield“ (predvoľba Značky › Ostatné obchody › Mountfield (záhradná technika))", tag("name"));
 	group: tr("Freemap");
 	fixAdd: "name=Mountfield";
 	fixAdd: "brand=Mountfield";
 	fixAdd: "brand:wikidata=Q21180783";
 }
 
-*[shop="garden_centre"][name=~/(?iu)^\s*(Mountfield)\s*$/][name!="Mountfield"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="garden_centre"][name=~/(?iu)^\s*(Mountfield)\s*$/][name!="Mountfield"][!brand]["brand:wikidata"="Q21180783"][inside("SK")],
-*[shop="garden_centre"][name=~/(?iu)^\s*(Mountfield)\s*$/][name!="Mountfield"][brand=~/(?iu)^\s*(Mountfield)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="garden_centre"][name=~/(?iu)^\s*(Mountfield)\s*$/][name!="Mountfield"][brand=~/(?iu)^\s*(Mountfield)\s*$/]["brand:wikidata"="Q21180783"][inside("SK")] {
-	throwWarning: tr("name={0} sa od predvoľby „Mountfield“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Ostatné obchody › Mountfield (záhradné centrum))", tag("name"));
+*[shop="groundskeeping"][name=~/(?iu)^\s*(Mountfield)\s*$/][name!="Mountfield"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="groundskeeping"][name=~/(?iu)^\s*(Mountfield)\s*$/][name!="Mountfield"][!brand]["brand:wikidata"="Q21180783"][inside("SK")],
+*[shop="groundskeeping"][name=~/(?iu)^\s*(Mountfield)\s*$/][name!="Mountfield"][brand=~/(?iu)^\s*(Mountfield)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="groundskeeping"][name=~/(?iu)^\s*(Mountfield)\s*$/][name!="Mountfield"][brand=~/(?iu)^\s*(Mountfield)\s*$/]["brand:wikidata"="Q21180783"][inside("SK")] {
+	throwWarning: tr("name={0} sa od predvoľby „Mountfield“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Ostatné obchody › Mountfield (záhradná technika))", tag("name"));
 	group: tr("Freemap");
 }
 
@@ -6244,71 +6278,37 @@ meta {
 	group: tr("Freemap");
 }
 
-/* SUPER ZOO [shop=pet] Q93998805 */
+/* Super zoo [shop=pet] Q93998805 */
 *["brand:wikidata"="Q93998805"][!brand][inside("SK")] {
-	throwWarning: tr("brand:wikidata=Q93998805 (SUPER ZOO), ale chýba brand (predvoľba Značky › Ostatné obchody › SUPER ZOO (chovateľské potreby))");
+	throwWarning: tr("brand:wikidata=Q93998805 (Super zoo), ale chýba brand (predvoľba Značky › Ostatné obchody › Super zoo (chovateľské potreby))");
 	group: tr("Freemap");
-	fixAdd: "brand=SUPER ZOO";
+	fixAdd: "brand=Super zoo";
 }
 
-*[shop="pet"][name="SUPER ZOO"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="pet"][name="SUPER ZOO"][brand="SUPER ZOO"][!"brand:wikidata"][inside("SK")] {
-	throwWarning: tr("„SUPER ZOO“: chýba značka reťazca SUPER ZOO (predvoľba Značky › Ostatné obchody › SUPER ZOO (chovateľské potreby))");
+*[shop="pet"][name="Super zoo"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="pet"][name="Super zoo"][brand="Super zoo"][!"brand:wikidata"][inside("SK")] {
+	throwWarning: tr("„Super zoo“: chýba značka reťazca Super zoo (predvoľba Značky › Ostatné obchody › Super zoo (chovateľské potreby))");
 	group: tr("Freemap");
-	fixAdd: "brand=SUPER ZOO";
+	fixAdd: "brand=Super zoo";
 	fixAdd: "brand:wikidata=Q93998805";
 }
 
-*[shop="pet"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*SUPER\s*ZOO|SUPER\s*ZOO\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="pet"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*SUPER\s*ZOO|SUPER\s*ZOO\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q93998805"][inside("SK")],
-*[shop="pet"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*SUPER\s*ZOO|SUPER\s*ZOO\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(SUPER\s*ZOO)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="pet"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*SUPER\s*ZOO|SUPER\s*ZOO\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(SUPER\s*ZOO)\s*$/]["brand:wikidata"="Q93998805"][inside("SK")] {
-	throwWarning: tr("name={0}: pre reťazec SUPER ZOO stačí „SUPER ZOO“ (predvoľba Značky › Ostatné obchody › SUPER ZOO (chovateľské potreby))", tag("name"));
+*[shop="pet"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Super\s*zoo|Super\s*zoo\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="pet"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Super\s*zoo|Super\s*zoo\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q93998805"][inside("SK")],
+*[shop="pet"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Super\s*zoo|Super\s*zoo\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Super\s*zoo)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="pet"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Super\s*zoo|Super\s*zoo\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Super\s*zoo)\s*$/]["brand:wikidata"="Q93998805"][inside("SK")] {
+	throwWarning: tr("name={0}: pre reťazec Super zoo stačí „Super zoo“ (predvoľba Značky › Ostatné obchody › Super zoo (chovateľské potreby))", tag("name"));
 	group: tr("Freemap");
-	fixAdd: "name=SUPER ZOO";
-	fixAdd: "brand=SUPER ZOO";
+	fixAdd: "name=Super zoo";
+	fixAdd: "brand=Super zoo";
 	fixAdd: "brand:wikidata=Q93998805";
 }
 
-*[shop="pet"][name=~/(?iu)^\s*(SUPER[\s-]*ZOO)\s*$/][name!="SUPER ZOO"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="pet"][name=~/(?iu)^\s*(SUPER[\s-]*ZOO)\s*$/][name!="SUPER ZOO"][!brand]["brand:wikidata"="Q93998805"][inside("SK")],
-*[shop="pet"][name=~/(?iu)^\s*(SUPER[\s-]*ZOO)\s*$/][name!="SUPER ZOO"][brand=~/(?iu)^\s*(SUPER[\s-]*ZOO)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="pet"][name=~/(?iu)^\s*(SUPER[\s-]*ZOO)\s*$/][name!="SUPER ZOO"][brand=~/(?iu)^\s*(SUPER[\s-]*ZOO)\s*$/]["brand:wikidata"="Q93998805"][inside("SK")] {
-	throwWarning: tr("name={0} sa od predvoľby „SUPER ZOO“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Ostatné obchody › SUPER ZOO (chovateľské potreby))", tag("name"));
-	group: tr("Freemap");
-}
-
-/* Tabak Press [shop=newsagent] Q110264693 */
-*["brand:wikidata"="Q110264693"][!brand][inside("SK")] {
-	throwWarning: tr("brand:wikidata=Q110264693 (Tabak Press), ale chýba brand (predvoľba Značky › Ostatné obchody › Tabak Press (trafika))");
-	group: tr("Freemap");
-	fixAdd: "brand=Tabak Press";
-}
-
-*[shop="newsagent"][name="Tabak Press"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="newsagent"][name="Tabak Press"][brand="Tabak Press"][!"brand:wikidata"][inside("SK")] {
-	throwWarning: tr("„Tabak Press“: chýba značka reťazca Tabak Press (predvoľba Značky › Ostatné obchody › Tabak Press (trafika))");
-	group: tr("Freemap");
-	fixAdd: "brand=Tabak Press";
-	fixAdd: "brand:wikidata=Q110264693";
-}
-
-*[shop="newsagent"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Tabak\s*Press|Tabak\s*Press\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="newsagent"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Tabak\s*Press|Tabak\s*Press\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][!brand]["brand:wikidata"="Q110264693"][inside("SK")],
-*[shop="newsagent"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Tabak\s*Press|Tabak\s*Press\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Tabak\s*Press)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="newsagent"][name=~/(?iu)^\s*((potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a)\s*[-–,]?\s*Tabak\s*Press|Tabak\s*Press\s*[-–,]?\s*(potraviny|ve[čc]ierka|lek[áa]re[ňn]|drog[ée]ri[ae]|poi[sš][tť]ov[ňn]a|predaj[ňn]a))\s*$/][brand=~/(?iu)^\s*(Tabak\s*Press)\s*$/]["brand:wikidata"="Q110264693"][inside("SK")] {
-	throwWarning: tr("name={0}: pre reťazec Tabak Press stačí „Tabak Press“ (predvoľba Značky › Ostatné obchody › Tabak Press (trafika))", tag("name"));
-	group: tr("Freemap");
-	fixAdd: "name=Tabak Press";
-	fixAdd: "brand=Tabak Press";
-	fixAdd: "brand:wikidata=Q110264693";
-}
-
-*[shop="newsagent"][name=~/(?iu)^\s*(Tabak[\s-]*Press)\s*$/][name!="Tabak Press"][!brand][!"brand:wikidata"][inside("SK")],
-*[shop="newsagent"][name=~/(?iu)^\s*(Tabak[\s-]*Press)\s*$/][name!="Tabak Press"][!brand]["brand:wikidata"="Q110264693"][inside("SK")],
-*[shop="newsagent"][name=~/(?iu)^\s*(Tabak[\s-]*Press)\s*$/][name!="Tabak Press"][brand=~/(?iu)^\s*(Tabak[\s-]*Press)\s*$/][!"brand:wikidata"][inside("SK")],
-*[shop="newsagent"][name=~/(?iu)^\s*(Tabak[\s-]*Press)\s*$/][name!="Tabak Press"][brand=~/(?iu)^\s*(Tabak[\s-]*Press)\s*$/]["brand:wikidata"="Q110264693"][inside("SK")] {
-	throwWarning: tr("name={0} sa od predvoľby „Tabak Press“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Ostatné obchody › Tabak Press (trafika))", tag("name"));
+*[shop="pet"][name=~/(?iu)^\s*(Super[\s-]*zoo)\s*$/][name!="Super zoo"][!brand][!"brand:wikidata"][inside("SK")],
+*[shop="pet"][name=~/(?iu)^\s*(Super[\s-]*zoo)\s*$/][name!="Super zoo"][!brand]["brand:wikidata"="Q93998805"][inside("SK")],
+*[shop="pet"][name=~/(?iu)^\s*(Super[\s-]*zoo)\s*$/][name!="Super zoo"][brand=~/(?iu)^\s*(Super[\s-]*zoo)\s*$/][!"brand:wikidata"][inside("SK")],
+*[shop="pet"][name=~/(?iu)^\s*(Super[\s-]*zoo)\s*$/][name!="Super zoo"][brand=~/(?iu)^\s*(Super[\s-]*zoo)\s*$/]["brand:wikidata"="Q93998805"][inside("SK")] {
+	throwWarning: tr("name={0} sa od predvoľby „Super zoo“ líši len písmenami alebo interpunkciou – overiť tvar (predvoľba Značky › Ostatné obchody › Super zoo (chovateľské potreby))", tag("name"));
 	group: tr("Freemap");
 }
 

@@ -2,7 +2,7 @@
 <presets xmlns="http://josm.openstreetmap.de/tagging-preset-1.0" author="Freemap Slovakia" version="0.1_2026-12-02" baselanguage="sk"
 	shortdescription="Brands in Slovakia" description="Common brands in Slovakia (shops, banks, ATMs, fuel…); tags from name-suggestion-index"
 	sk.shortdescription="Značky na Slovensku" sk.description="Bežné značky na Slovensku (obchody, banky, bankomaty, čerpacie stanice…); tagy podľa name-suggestion-index">
-<!-- Vygenerované skriptom tools/gen_znacky.py, ručne needitovať. -->
+<!-- Vygenerované skriptom tools/gen_znacky.py (NSI 9.0.20261121), ručne needitovať. -->
 	<chunk id="opening_hours">
 		<combo key="opening_hours" text="Opening Hours" sk.text="Otváracie hodiny" editable="true" values_sort="false" values_searchable="true">
 			<list_entry value='Mo-Fr "na objednávku/on appointment"' sk.display_value="Po–Pi na objednávku"/>
@@ -52,7 +52,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="CBA (potraviny)" icon="presets/shop/convenience.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 74; NSI cba-f7572f -->
+				<!-- výskyt v SK: 74; NSI cba-0169d5 -->
 				<key key="shop" value="convenience"/>
 				<key key="brand" value="CBA" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q779845"/>
@@ -62,7 +62,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="CBA (supermarket)" icon="presets/shop/supermarket.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 47; NSI cba-6e9bfc -->
+				<!-- výskyt v SK: 47; NSI cba-bd41fe -->
 				<key key="shop" value="supermarket"/>
 				<key key="brand" value="CBA" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q779845"/>
@@ -99,9 +99,9 @@
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 			</item>
-			<item name="Delikateso (darčeky)" icon="presets/shop/present.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 22; NSI delikateso-0ff275 -->
-				<key key="shop" value="gift"/>
+			<item name="Delikateso (lahôdky)" icon="presets/shop/groceries/deli.svg" type="node,closedway,multipolygon" preset_name_label="true">
+				<!-- výskyt v SK: 22; NSI delikateso-41e72f -->
+				<key key="shop" value="deli"/>
 				<key key="brand" value="Delikateso" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q134271304"/>
 				<key key="name" value="Delikateso" match="none"/>
@@ -255,7 +255,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="Minit (pekáreň)" icon="presets/shop/groceries/bakery.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 63; NSI minit-3ca1fa -->
+				<!-- výskyt v SK: 63; NSI minit-84395e -->
 				<key key="shop" value="bakery"/>
 				<key key="brand" value="Minit" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q116681166"/>
@@ -357,7 +357,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="Tesco Expres (potraviny)" icon="presets/shop/convenience.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 48; NSI tescoexpres-2496a5 -->
+				<!-- výskyt v SK: 48; NSI tescoexpres-65ae8a -->
 				<key key="shop" value="convenience"/>
 				<key key="brand" value="Tesco Expres" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q98456772"/>
@@ -374,7 +374,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="Víno Levice (víno)" icon="presets/shop/wine.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 21; OSM (nie je v NSI) -->
+				<!-- výskyt v SK: 21; NSI vinolevice-004185 -->
 				<key key="shop" value="wine"/>
 				<key key="brand" value="Víno Levice" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q139781200"/>
@@ -383,7 +383,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="Viva (potraviny)" icon="presets/shop/convenience.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 21; NSI viva-856fe1 -->
+				<!-- výskyt v SK: 21; NSI viva-16370c -->
 				<key key="shop" value="convenience"/>
 				<key key="brand" value="Viva" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q120134542"/>
@@ -392,7 +392,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="Viva Billa (potraviny)" icon="presets/shop/convenience.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 18; NSI vivabilla-65ae8a -->
+				<!-- výskyt v SK: 18; NSI vivabilla-e31089 -->
 				<key key="shop" value="convenience"/>
 				<key key="brand" value="Viva Billa" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q124305949"/>
@@ -517,7 +517,7 @@
 				<check key="atm" text="ATM" sk.text="Bankomat"/>
 			</item>
 			<item name="Penta Bank (banka)" icon="presets/money/bank.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 11; OSM (nie je v NSI) -->
+				<!-- výskyt v SK: 15; NSI pentabank-dde967 -->
 				<key key="amenity" value="bank"/>
 				<key key="brand" value="Penta Bank" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q12774628"/>
@@ -565,17 +565,6 @@
 				<key key="brand:wikidata" value="Q13538661"/>
 				<key key="brand:wikipedia" value="sk:Prima banka Slovensko" match="none"/>
 				<key key="name" value="Prima banka" match="none"/>
-				<text key="branch" text="Branch" sk.text="Pobočka"/>
-				<reference ref="opening_hours"/>
-				<check key="atm" text="ATM" sk.text="Bankomat"/>
-			</item>
-			<item name="Privatbanka (banka)" icon="presets/money/bank.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 15; NSI privatbanka-6a1dfb -->
-				<key key="amenity" value="bank"/>
-				<key key="brand" value="Privatbanka" match="keyvalue"/>
-				<key key="brand:wikidata" value="Q12774628"/>
-				<key key="brand:wikipedia" value="sk:Penta Bank" match="none"/>
-				<key key="name" value="Privatbanka" match="none"/>
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 				<check key="atm" text="ATM" sk.text="Bankomat"/>
@@ -663,7 +652,7 @@
 				<check key="atm" text="ATM" sk.text="Bankomat"/>
 			</item>
 			<item name="UniCredit Bank (bankomat)" icon="presets/money/atm.svg" type="node" preset_name_label="true">
-				<!-- výskyt v SK: 95; NSI unicreditbank-3ecec5 -->
+				<!-- výskyt v SK: 95; NSI unicreditbank-4ebdde -->
 				<key key="amenity" value="atm"/>
 				<key key="brand" value="UniCredit Bank" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q45568"/>
@@ -673,7 +662,7 @@
 				<check key="cash_in" text="Cash deposit" sk.text="Vklad hotovosti"/>
 			</item>
 			<item name="UniCredit Bank (banka)" icon="presets/money/bank.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 43; NSI unicreditbank-ff6e1c -->
+				<!-- výskyt v SK: 43; NSI unicreditbank-900faa -->
 				<key key="amenity" value="bank"/>
 				<key key="brand" value="UniCredit Bank" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q45568"/>
@@ -683,24 +672,25 @@
 				<reference ref="opening_hours"/>
 				<check key="atm" text="ATM" sk.text="Bankomat"/>
 			</item>
-			<item name="Všeobecná úverová banka (bankomat)" icon="presets/money/atm.svg" type="node" preset_name_label="true">
-				<!-- výskyt v SK: 523; NSI vseobecnauverovabanka-6843ee -->
+			<item name="VÚB banka (bankomat)" icon="presets/money/atm.svg" type="node" preset_name_label="true">
+				<!-- výskyt v SK: 523; NSI vubbanka-6843ee -->
 				<key key="amenity" value="atm"/>
-				<key key="brand" value="Všeobecná úverová banka" match="keyvalue"/>
+				<key key="brand" value="VÚB banka" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q12778981"/>
 				<key key="brand:wikipedia" value="sk:Všeobecná úverová banka" match="none"/>
-				<key key="operator" value="Všeobecná úverová banka" match="none"/>
+				<key key="operator" value="VÚB banka" match="none"/>
 				<key key="operator:wikidata" value="Q12778981" match="none"/>
+				<key key="brand:short" value="VÚB" match="none"/>
 				<check key="cash_in" text="Cash deposit" sk.text="Vklad hotovosti"/>
 			</item>
-			<item name="Všeobecná úverová banka (banka)" icon="presets/money/bank.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 105; NSI vseobecnauverovabanka-6a1dfb -->
+			<item name="VÚB banka (banka)" icon="presets/money/bank.svg" type="node,closedway,multipolygon" preset_name_label="true">
+				<!-- výskyt v SK: 105; NSI vubbanka-6a1dfb -->
 				<key key="amenity" value="bank"/>
-				<key key="brand" value="Všeobecná úverová banka" match="keyvalue"/>
+				<key key="brand" value="VÚB banka" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q12778981"/>
 				<key key="brand:wikipedia" value="sk:Všeobecná úverová banka" match="none"/>
-				<key key="name" value="Všeobecná úverová banka" match="none"/>
-				<key key="short_name" value="VUB" match="none"/>
+				<key key="name" value="VÚB banka" match="none"/>
+				<key key="brand:short" value="VÚB" match="none"/>
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 				<check key="atm" text="ATM" sk.text="Bankomat"/>
@@ -718,7 +708,7 @@
 		</group>
 		<group name="Lekárne" en.name="Pharmacies" icon="presets/health/pharmacy.svg">
 			<item name="Benu" icon="presets/health/pharmacy.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 118; NSI benu-1cd44c -->
+				<!-- výskyt v SK: 118; NSI benu-c1f9dd -->
 				<key key="amenity" value="pharmacy"/>
 				<key key="brand" value="Benu" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q62562792"/>
@@ -739,12 +729,12 @@
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 			</item>
-			<item name="PLUS LEKÁREŇ" icon="presets/health/pharmacy.svg" type="node,closedway,multipolygon" preset_name_label="true">
+			<item name="Plus Lekáreň" icon="presets/health/pharmacy.svg" type="node,closedway,multipolygon" preset_name_label="true">
 				<!-- výskyt v SK: 79; NSI pluslekaren-f39a0c -->
 				<key key="amenity" value="pharmacy"/>
-				<key key="brand" value="PLUS LEKÁREŇ" match="keyvalue"/>
+				<key key="brand" value="Plus Lekáreň" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q108369059"/>
-				<key key="name" value="PLUS LEKÁREŇ" match="none"/>
+				<key key="name" value="Plus Lekáreň" match="none"/>
 				<key key="healthcare" value="pharmacy" match="none"/>
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
@@ -818,7 +808,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="OMV (autoumyváreň)" icon="presets/vehicle/car_wash.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 40; NSI omv-43b899 -->
+				<!-- výskyt v SK: 40; NSI omv-3df771 -->
 				<key key="amenity" value="car_wash"/>
 				<key key="brand" value="OMV" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q168238"/>
@@ -828,7 +818,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="OMV (čerpacia stanica)" icon="presets/vehicle/fuel.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 126; NSI omv-b3d110 -->
+				<!-- výskyt v SK: 126; NSI omv-af9909 -->
 				<key key="amenity" value="fuel"/>
 				<key key="brand" value="OMV" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q168238"/>
@@ -848,7 +838,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="Orlen (autoumyváreň)" icon="presets/vehicle/car_wash.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 14; NSI orlen-c680df -->
+				<!-- výskyt v SK: 14; NSI orlen-24fec3 -->
 				<key key="amenity" value="car_wash"/>
 				<key key="brand" value="Orlen" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q971649"/>
@@ -858,7 +848,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="Orlen (čerpacia stanica)" icon="presets/vehicle/fuel.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 63; NSI orlen-5730fb -->
+				<!-- výskyt v SK: 63; NSI orlen-712fd1 -->
 				<key key="amenity" value="fuel"/>
 				<key key="brand" value="Orlen" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q971649"/>
@@ -878,7 +868,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="Penový raj (autoumyváreň)" icon="presets/vehicle/car_wash.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 14; NSI penovyraj-3482c3 -->
+				<!-- výskyt v SK: 14; NSI penovyraj-95225d -->
 				<key key="amenity" value="car_wash"/>
 				<key key="brand" value="Penový raj" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q132352763"/>
@@ -905,7 +895,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="Shell (čerpacia stanica)" icon="presets/vehicle/fuel.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 102; NSI shell-e657ec -->
+				<!-- výskyt v SK: 102; NSI shell-d42a8c -->
 				<key key="amenity" value="fuel"/>
 				<key key="brand" value="Shell" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q110716465"/>
@@ -1018,14 +1008,12 @@
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 			</item>
-			<item name="TOP Drogerie (drogéria)" icon="presets/shop/chemist.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 16; NSI topdrogerie-419e7d -->
+			<item name="Top drogéria (Slovensko) (drogéria)" icon="presets/shop/chemist.svg" type="node,closedway,multipolygon" preset_name_label="true">
+				<!-- výskyt v SK: 16; NSI topdrogeria-a99570 -->
 				<key key="shop" value="chemist"/>
-				<key key="brand" value="TOP Drogerie" match="keyvalue"/>
+				<key key="brand" value="Top drogéria" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q93429821"/>
-				<key key="name" value="TOP Drogerie" match="none"/>
-				<key key="name:en" value="TOP Drogerie" match="none"/>
-				<key key="name:sk" value="TOP Drogéria" match="none"/>
+				<key key="name" value="Top drogéria" match="none"/>
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 			</item>
@@ -1083,7 +1071,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="Cropp (oblečenie)" icon="presets/shop/clothes.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 15; NSI cropp-f09482 -->
+				<!-- výskyt v SK: 15; NSI cropp-049ecd -->
 				<key key="shop" value="clothes"/>
 				<key key="brand" value="Cropp" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q9196793"/>
@@ -1122,7 +1110,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="House (oblečenie)" icon="presets/shop/clothes.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 13; NSI house-f09482 -->
+				<!-- výskyt v SK: 13; NSI house-049ecd -->
 				<key key="shop" value="clothes"/>
 				<key key="brand" value="House" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q9294202"/>
@@ -1171,12 +1159,12 @@
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 			</item>
-			<item name="OZETA (oblečenie)" icon="presets/shop/clothes.svg" type="node,closedway,multipolygon" preset_name_label="true">
+			<item name="Ozeta (oblečenie)" icon="presets/shop/clothes.svg" type="node,closedway,multipolygon" preset_name_label="true">
 				<!-- výskyt v SK: 13; NSI ozeta-691270 -->
 				<key key="shop" value="clothes"/>
-				<key key="brand" value="OZETA" match="keyvalue"/>
+				<key key="brand" value="Ozeta" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q116867769"/>
-				<key key="name" value="OZETA" match="none"/>
+				<key key="name" value="Ozeta" match="none"/>
 				<key key="clothes" value="suits" match="none"/>
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
@@ -1192,7 +1180,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="Reserved (oblečenie)" icon="presets/shop/clothes.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 19; NSI reserved-3937bd -->
+				<!-- výskyt v SK: 19; NSI reserved-efb546 -->
 				<key key="shop" value="clothes"/>
 				<key key="brand" value="Reserved" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q21809354"/>
@@ -1211,7 +1199,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="Sinsay (oblečenie)" icon="presets/shop/clothes.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 66; NSI sinsay-3937bd -->
+				<!-- výskyt v SK: 66; NSI sinsay-efb546 -->
 				<key key="shop" value="clothes"/>
 				<key key="brand" value="Sinsay" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q107410579"/>
@@ -1239,12 +1227,12 @@
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 			</item>
-			<item name="TEXTILE house (oblečenie – second hand)" icon="presets/shop/second_hand.svg" type="node,closedway,multipolygon" preset_name_label="true">
+			<item name="Textile house (oblečenie – second hand)" icon="presets/shop/second_hand.svg" type="node,closedway,multipolygon" preset_name_label="true">
 				<!-- výskyt v SK: 25; NSI textilehouse-86acc9 -->
 				<key key="shop" value="clothes"/>
-				<key key="brand" value="TEXTILE house" match="keyvalue"/>
+				<key key="brand" value="Textile house" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q77878002"/>
-				<key key="name" value="TEXTILE house" match="none"/>
+				<key key="name" value="Textile house" match="none"/>
 				<key key="second_hand" value="only" match="none"/>
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
@@ -1283,12 +1271,12 @@
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 			</item>
-			<item name="HAGARD:HAL (elektroinštalačný materiál)" icon="presets/craft/electrician.svg" type="node,closedway,multipolygon" preset_name_label="true">
+			<item name="Hagard:Hal (elektroinštalačný materiál)" icon="presets/craft/electrician.svg" type="node,closedway,multipolygon" preset_name_label="true">
 				<!-- výskyt v SK: 16; NSI hagardhal-901985 -->
 				<key key="shop" value="electrical"/>
-				<key key="brand" value="HAGARD:HAL" match="keyvalue"/>
+				<key key="brand" value="Hagard:Hal" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q134268487"/>
-				<key key="name" value="HAGARD:HAL" match="none"/>
+				<key key="name" value="Hagard:Hal" match="none"/>
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 			</item>
@@ -1312,7 +1300,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="O2 (mobily)" icon="presets/shop/mobile_phone.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 49; NSI o2-8befd0 -->
+				<!-- výskyt v SK: 49; NSI o2-d2c5a6 -->
 				<key key="shop" value="mobile_phone"/>
 				<key key="brand" value="O2" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q1759255"/>
@@ -1322,7 +1310,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="Orange (mobily)" icon="presets/shop/mobile_phone.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 54; NSI orange-3f18db -->
+				<!-- výskyt v SK: 54; NSI orange-87fd86 -->
 				<key key="shop" value="mobile_phone"/>
 				<key key="brand" value="Orange" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q1431486"/>
@@ -1363,11 +1351,13 @@
 		</group>
 		<group name="Rýchle občerstvenie a kaviarne" en.name="Fast food and cafes" icon="presets/food/fast_food.svg">
 			<item name="Caffé Trieste (kaviareň)" icon="presets/food/cafe.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 17; OSM (nie je v NSI) -->
+				<!-- výskyt v SK: 15; NSI caffetrieste-e4c208 -->
 				<key key="amenity" value="cafe"/>
 				<key key="brand" value="Caffé Trieste" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q136735524"/>
 				<key key="name" value="Caffé Trieste" match="none"/>
+				<key key="cuisine" value="coffee_shop" match="none"/>
+				<key key="takeaway" value="yes" match="none"/>
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 			</item>
@@ -1393,7 +1383,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="McDonald's (rýchle občerstvenie)" icon="presets/food/fast_food.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 57; NSI mcdonalds-c9aa1b -->
+				<!-- výskyt v SK: 57; NSI mcdonalds-d35a75 -->
 				<key key="amenity" value="fast_food"/>
 				<key key="brand" value="McDonald's" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q38076"/>
@@ -1431,7 +1421,7 @@
 		</group>
 		<group name="Poisťovne" en.name="Insurance" icon="presets/money/bank.svg">
 			<item name="Allianz" icon="presets/money/bank.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 76; NSI allianz-400bd0 -->
+				<!-- výskyt v SK: 76; NSI allianz-79a81a -->
 				<key key="office" value="insurance"/>
 				<key key="brand" value="Allianz" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q487292"/>
@@ -1479,8 +1469,8 @@
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 			</item>
-			<item name="Kooperativa" icon="presets/money/bank.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 49; OSM (nie je v NSI) -->
+			<item name="Kooperativa (Slovensko)" icon="presets/money/bank.svg" type="node,closedway,multipolygon" preset_name_label="true">
+				<!-- výskyt v SK: 42; NSI kooperativa-780b74 -->
 				<key key="office" value="insurance"/>
 				<key key="brand" value="Kooperativa" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q96129121"/>
@@ -1510,7 +1500,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="Uniqa" icon="presets/money/bank.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 46; NSI uniqa-dc7360 -->
+				<!-- výskyt v SK: 46; NSI uniqa-39b262 -->
 				<key key="office" value="insurance"/>
 				<key key="brand" value="Uniqa" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q1022419"/>
@@ -1543,14 +1533,14 @@
 			</item>
 		</group>
 		<group name="Auto" en.name="Cars" icon="presets/vehicle/car_parts.svg">
-			<item name="AAA Auto (autobazár/predajca)" icon="presets/shop/vehicle.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 15; OSM (nie je v NSI) -->
+			<item name="AAA Auto (autobazár/predajca – second hand)" icon="presets/shop/second_hand.svg" type="node,closedway,multipolygon" preset_name_label="true">
+				<!-- výskyt v SK: 15; NSI aaaauto-e524cd -->
 				<key key="shop" value="car"/>
 				<key key="brand" value="AAA Auto" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q10359961"/>
 				<key key="brand:wikipedia" value="cs:AAA Auto" match="none"/>
 				<key key="name" value="AAA Auto" match="none"/>
-				<key key="operator" value="AAA Auto" match="none"/>
+				<key key="second_hand" value="only" match="none"/>
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 			</item>
@@ -1583,7 +1573,7 @@
 		</group>
 		<group name="Ostatné obchody" en.name="Other shops" icon="presets/shop/variety_store.svg">
 			<item name="Action (zmiešaný tovar)" icon="presets/shop/variety_store.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 36; NSI action-ba0d1d -->
+				<!-- výskyt v SK: 36; NSI action-affbc2 -->
 				<key key="shop" value="variety_store"/>
 				<key key="brand" value="Action" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q2634111"/>
@@ -1670,7 +1660,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="Erotic City (erotika)" icon="presets/shop/erotic.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 14; OSM (nie je v NSI) -->
+				<!-- výskyt v SK: 13; NSI eroticcity-ab177e -->
 				<key key="shop" value="erotic"/>
 				<key key="brand" value="Erotic City" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q58488837"/>
@@ -1706,11 +1696,11 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="Fokus očná optika (optika)" icon="presets/shop/optician.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 45; OSM (nie je v NSI) -->
+				<!-- výskyt v SK: 29; NSI fokusocnaoptika-32f57e -->
 				<key key="shop" value="optician"/>
 				<key key="brand" value="Fokus očná optika" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q96140720"/>
-				<key key="name" value="Fokus" match="none"/>
+				<key key="name" value="Fokus očná optika" match="none"/>
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 			</item>
@@ -1724,13 +1714,31 @@
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 			</item>
-			<item name="GECO (trafika)" icon="presets/shop/news.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 28; NSI geco-6f95ad -->
-				<key key="shop" value="newsagent"/>
-				<key key="brand" value="GECO" match="keyvalue"/>
+			<item name="Geco (tabak)" icon="presets/shop/tobacco.svg" type="node,closedway,multipolygon" preset_name_label="true">
+				<!-- výskyt v SK: 28; NSI geco-1804fc -->
+				<key key="shop" value="tobacco"/>
+				<key key="brand" value="Geco" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q58206631"/>
 				<key key="brand:wikipedia" value="cs:Geco" match="none"/>
-				<key key="name" value="GECO" match="none"/>
+				<key key="name" value="Geco" match="none"/>
+				<text key="branch" text="Branch" sk.text="Pobočka"/>
+				<reference ref="opening_hours"/>
+			</item>
+			<item name="GGT Tabak Press (stánok)" icon="presets/shop/kiosk.svg" type="node,closedway,multipolygon" preset_name_label="true">
+				<!-- výskyt v SK: 18; NSI ggttabakpress-420278 -->
+				<key key="shop" value="kiosk"/>
+				<key key="brand" value="GGT" match="keyvalue"/>
+				<key key="brand:wikidata" value="Q110264693"/>
+				<key key="name" value="GGT Tabak Press" match="none"/>
+				<text key="branch" text="Branch" sk.text="Pobočka"/>
+				<reference ref="opening_hours"/>
+			</item>
+			<item name="GGT Tabak Press (tabak)" icon="presets/shop/tobacco.svg" type="node,closedway,multipolygon" preset_name_label="true">
+				<!-- výskyt v SK: 49; NSI ggttabakpress-219048 -->
+				<key key="shop" value="tobacco"/>
+				<key key="brand" value="GGT" match="keyvalue"/>
+				<key key="brand:wikidata" value="Q110264693"/>
+				<key key="name" value="GGT Tabak Press" match="none"/>
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 			</item>
@@ -1800,7 +1808,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="M+M Tabak (tabak)" icon="presets/shop/tobacco.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 15; OSM (nie je v NSI) -->
+				<!-- výskyt v SK: 12; NSI mmtabak-219048 -->
 				<key key="shop" value="tobacco"/>
 				<key key="brand" value="M+M Tabak" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q136689176"/>
@@ -1846,9 +1854,9 @@
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 			</item>
-			<item name="Mountfield (záhradné centrum)" icon="presets/shop/garden_centre.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 17; NSI mountfield-570714 -->
-				<key key="shop" value="garden_centre"/>
+			<item name="Mountfield (záhradná technika)" icon="presets/shop/garden_centre.svg" type="node,closedway,multipolygon" preset_name_label="true">
+				<!-- výskyt v SK: 17; NSI mountfield-9aa91c -->
+				<key key="shop" value="groundskeeping"/>
 				<key key="brand" value="Mountfield" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q21180783"/>
 				<key key="brand:wikipedia" value="cs:Mountfield" match="none"/>
@@ -1875,7 +1883,7 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="OBI (hobbymarket)" icon="presets/shop/diy_store.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 19; NSI obi-d5381e -->
+				<!-- výskyt v SK: 19; NSI obi-5571de -->
 				<key key="shop" value="doityourself"/>
 				<key key="brand" value="OBI" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q300518"/>
@@ -1951,21 +1959,12 @@
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 			</item>
-			<item name="SUPER ZOO (chovateľské potreby)" icon="presets/shop/pet.svg" type="node,closedway,multipolygon" preset_name_label="true">
+			<item name="Super zoo (chovateľské potreby)" icon="presets/shop/pet.svg" type="node,closedway,multipolygon" preset_name_label="true">
 				<!-- výskyt v SK: 69; NSI superzoo-09e3e7 -->
 				<key key="shop" value="pet"/>
-				<key key="brand" value="SUPER ZOO" match="keyvalue"/>
+				<key key="brand" value="Super zoo" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q93998805"/>
-				<key key="name" value="SUPER ZOO" match="none"/>
-				<text key="branch" text="Branch" sk.text="Pobočka"/>
-				<reference ref="opening_hours"/>
-			</item>
-			<item name="Tabak Press (trafika)" icon="presets/shop/news.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 38; NSI tabakpress-5d4c3a -->
-				<key key="shop" value="newsagent"/>
-				<key key="brand" value="Tabak Press" match="keyvalue"/>
-				<key key="brand:wikidata" value="Q110264693"/>
-				<key key="name" value="Tabak Press" match="none"/>
+				<key key="name" value="Super zoo" match="none"/>
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 			</item>
@@ -2008,13 +2007,11 @@
 				<reference ref="opening_hours"/>
 			</item>
 			<item name="Záložňa Breva (záložňa)" icon="presets/shop/pawnbroker.svg" type="node,closedway,multipolygon" preset_name_label="true">
-				<!-- výskyt v SK: 41; NSI zaloznabreva-504b45 -->
+				<!-- výskyt v SK: 41; NSI zaloznabreva-73b22a -->
 				<key key="shop" value="pawnbroker"/>
 				<key key="brand" value="Záložňa Breva" match="keyvalue"/>
 				<key key="brand:wikidata" value="Q108371754"/>
 				<key key="name" value="Záložňa Breva" match="none"/>
-				<key key="name:cs" value="Zastavárna Index" match="none"/>
-				<key key="name:sk" value="Záložňa Breva" match="none"/>
 				<text key="branch" text="Branch" sk.text="Pobočka"/>
 				<reference ref="opening_hours"/>
 			</item>
