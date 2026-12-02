@@ -1,0 +1,1122 @@
+meta {
+	title: "Freemap – prevádzkovatelia podľa registra";
+	version: "0.1_2026-12-02";
+	description: "Kontrola tagu operator voči Registru právnických osôb (ŠÚ SR, CC BY 4.0)";
+	author: "Freemap Slovakia";
+}
+
+/* Vygenerované skriptom tools/gen_operatori.py, ručne needitovať. */
+
+*[operator="1.Baseballový klub Slávia UPJŠ Košice o.z."] {
+	throwWarning: "operator: firma (IČO 31967418) sa v registri premenovala na „1.BK Seals Košice - Šaca“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="1. Humenská s.r.o."] {
+	throwWarning: "operator: firma „1. Humenská s.r.o.“ (IČO 46995498) podľa registra zanikla 2022-08-31 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="365.bank, a.s."] {
+	throwWarning: "operator: firma „365.bank, a.s.“ (IČO 31340890) podľa registra zanikla 2026-11-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="A3 SPORT s.r.o."] {
+	throwWarning: "operator: firma (IČO 36661856) sa v registri premenovala na „BDS SPORT SK s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ADECCO Slovakia, s.r.o."] {
+	throwWarning: "operator: firma (IČO 44077866) sa v registri premenovala na „Talent Solutions, s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ADL s.r.o."] {
+	throwWarning: "operator: firma (IČO 47345683) sa v registri premenovala na „Arcadia Packs s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Akadémia Košice, n.o."] {
+	throwWarning: "operator: firma (IČO 45739897) sa v registri teraz volá „Špecializovaná nemocnica pre choroby hlavy a krku Akadémia Košice, n.o.“";
+	fixAdd: "operator=Špecializovaná nemocnica pre choroby hlavy a krku Akadémia Košice, n.o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ALEAS s.r.o."] {
+	throwWarning: "operator: firma „ALEAS s.r.o.“ (IČO 45467323) podľa registra zanikla 2025-07-12 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ALEX RV s.r.o."] {
+	throwWarning: "operator: firma (IČO 36572489) je podľa registra „ALEX RV, s.r.o. v likvidácii“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ALLTOYS, spol. s.r.o."] {
+	throwWarning: "operator: firma (IČO 31569323) sa v registri premenovala na „SPARKYS SK, s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ANDRITZ Kufferath s.r.o."] {
+	throwWarning: "operator: firma „ANDRITZ Kufferath s.r.o.“ (IČO 34140191) podľa registra zanikla 2026-07-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ANDROMEDA Pro, s.r.o."] {
+	throwWarning: "operator: firma (IČO 51324873) sa v registri premenovala na „BISTRO PARK KE s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="APLEND City, s. r. o."] {
+	throwWarning: "operator: firma „APLEND City, s. r. o.“ (IČO 50369229) podľa registra zanikla 2025-01-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ARAŠID spol. s.r.o."] {
+	throwWarning: "operator: firma „ARAŠID spol. s.r.o.“ (IČO 36054241) podľa registra zanikla 2025-11-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ARCOLA, a.s."] {
+	throwWarning: "operator: firma (IČO 35792442) sa v registri teraz volá „ARCOLA, s. r. o.“";
+	fixAdd: "operator=ARCOLA, s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Arena cafe, s.r.o."] {
+	throwWarning: "operator: firma „Arena cafe, s.r.o.“ (IČO 47472316) podľa registra zanikla 2025-01-10 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ARKON, a.s."] {
+	throwWarning: "operator: firma (IČO 45434395) sa v registri teraz volá „KOINA, a. s.“";
+	fixAdd: "operator=KOINA, a. s.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ASKOV a.s."] {
+	throwWarning: "operator: firma „ASKOV a.s.“ (IČO 36327751) podľa registra zanikla 2015-03-06 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ASSA, spol. s r.o."] {
+	throwWarning: "operator: firma (IČO 31601634) je podľa registra „ASSA, spol. s r.o. v likvidácii“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="A-Team SK s.r.o."] {
+	throwWarning: "operator: firma (IČO 46932194) sa v registri teraz volá „HOTEMI SK s. r. o.“";
+	fixAdd: "operator=HOTEMI SK s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Aureus Services, s.r.o."] {
+	throwWarning: "operator: firma (IČO 45442088) sa v registri premenovala na „Tuli A Tuli Laboratories s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Autoklub a.s."] {
+	throwWarning: "operator: firma (IČO 45516286) sa v registri teraz volá „AUTOKLUB, s. r. o.“";
+	fixAdd: "operator=AUTOKLUB, s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Autoškola GAMA, s.r.o."] {
+	throwWarning: "operator: firma (IČO 35933046) sa v registri teraz volá „Autoškola FJORI s. r. o.“";
+	fixAdd: "operator=Autoškola FJORI s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Bala, s.r.o."] {
+	throwWarning: "operator: firma „Bala, s.r.o.“ (IČO 36204536) podľa registra zanikla 2022-11-11 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Bandy Food, s.r.o."] {
+	throwWarning: "operator: firma (IČO 53757572) je podľa registra „Bandy Food, s.r.o. v likvidácii“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="BC Building s.r.o"] {
+	throwWarning: "operator: firma „BC Building s.r.o“ (IČO 50051768) podľa registra zanikla 2023-12-08 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Beautycar s.r.o."] {
+	throwWarning: "operator: firma (IČO 48316105) sa v registri teraz volá „carera beautycar s.r.o.“";
+	fixAdd: "operator=carera beautycar s.r.o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Beauty UP s. r. o."] {
+	throwWarning: "operator: firma (IČO 56415818) sa v registri premenovala na „PIXY group s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Bella Vita Group s.r.o"] {
+	throwWarning: "operator: firma (IČO 53015011) sa v registri premenovala na „MARKETBID s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="BENU Slovensko, a. s."] {
+	throwWarning: "operator: firma „BENU Slovensko, a. s.“ (IČO 47990481) podľa registra zanikla 2017-04-26 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Bershka Slovakia, s.r.o."] {
+	throwWarning: "operator: firma „Bershka Slovakia, s.r.o.“ (IČO 36780243) podľa registra zanikla 2021-02-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="BIDON CAFFE, s.r.o."] {
+	throwWarning: "operator: firma (IČO 51172593) sa v registri premenovala na „bg coffe s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="BigOak s.r.o."] {
+	throwWarning: "operator: firma (IČO 45395489) je podľa registra „BigOak s.r.o. v konkurze“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="BIOHEM, spol. s r.o."] {
+	throwWarning: "operator: firma „BIOHEM, spol. s r.o.“ (IČO 31442617) podľa registra zanikla 2023-01-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Biomedical Engineering, s.r.o."] {
+	throwWarning: "operator: firma (IČO 45329818) sa v registri premenovala na „Explicell s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Bratislavská teplárenská, a. s."] {
+	throwWarning: "operator: firma „Bratislavská teplárenská, a. s.“ (IČO 35823542) podľa registra zanikla 2022-05-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="BUKOVECKÁ S.R.O."] {
+	throwWarning: "operator: firma (IČO 51267772) sa v registri premenovala na „Čížik s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Bushman Slovakia s.r.o."] {
+	throwWarning: "operator: firma „Bushman Slovakia s.r.o.“ (IČO 35853671) podľa registra zanikla 2023-11-16 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="CAMAIEU SLOVAKIA s.r.o."] {
+	throwWarning: "operator: firma (IČO 44146647) je podľa registra „CAMAIEU SLOVAKIA s. r. o. v konkurze“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="CARDIO D&R, s.r.o. Košice"] {
+	throwWarning: "operator: firma (IČO 36572241) sa v registri premenovala na „PRIME CARDIO s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Carlton Property, s.r.o."] {
+	throwWarning: "operator: firma „Carlton Property, s.r.o.“ (IČO 36860492) podľa registra zanikla 2026-01-26 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="CBA Slovakia, a.s."] {
+	throwWarning: "operator: firma (IČO 36620319) je podľa registra „Potraviny Kačka, a.s. „v konkurze““ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="CCC Slovakia s.r.o."] {
+	throwWarning: "operator: firma (IČO 46509500) sa v registri teraz volá „Modivo Slovakia, s. r. o.“";
+	fixAdd: "operator=Modivo Slovakia, s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Celltex Hygiene s.r.o."] {
+	throwWarning: "operator: firma „Celltex Hygiene s.r.o.“ (IČO 46115714) podľa registra zanikla 2021-06-04 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Cezare s.r.o."] {
+	throwWarning: "operator: firma „Cezare s.r.o.“ (IČO 36659002) podľa registra zanikla 2025-02-12 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="CHICHO s.r.o."] {
+	throwWarning: "operator: firma (IČO 44043074) sa v registri teraz volá „CHICHO, r.s.p., s. r. o.“";
+	fixAdd: "operator=CHICHO, r.s.p., s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="CHILL, s.r.o."] {
+	throwWarning: "operator: firma „CHILL, s.r.o.“ (IČO 47124253) podľa registra zanikla 2025-01-21 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="CITY GASTRO s.r.o."] {
+	throwWarning: "operator: firma (IČO 46323279) sa v registri teraz volá „CITY GASTRO a. s.“";
+	fixAdd: "operator=CITY GASTRO a. s.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="CITY STORAGE, s.r.o."] {
+	throwWarning: "operator: firma (IČO 51862107) sa v registri premenovala na „BENU Páričkova, s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Commodum s.r.o."] {
+	throwWarning: "operator: firma „Commodum s.r.o.“ (IČO 36345831) podľa registra zanikla 2023-05-06 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ContiTrade Slovakia s. r. o."] {
+	throwWarning: "operator: firma (IČO 36336556) sa v registri teraz volá „BestDrive Slovakia s.r.o.“";
+	fixAdd: "operator=BestDrive Slovakia s.r.o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="CTR Košice centrum, a.s."] {
+	throwWarning: "operator: firma „CTR Košice centrum, a.s.“ (IČO 44113170) podľa registra zanikla 2015-08-31 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="CVIK INDUSTRY s.r.o."] {
+	throwWarning: "operator: firma „CVIK INDUSTRY s.r.o.“ (IČO 45569762) podľa registra zanikla 2024-01-24 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="DECODOM, spol. s.r.o."] {
+	throwWarning: "operator: firma (IČO 36305073) je podľa registra „DECODOM, spol. s r.o. v konkurze“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Diagnostické centrum Hlohovec, s. r. o."] {
+	throwWarning: "operator: firma (IČO 54432791) sa v registri teraz volá „Diagnostické centrum AGEL Hlohovec s. r. o.“";
+	fixAdd: "operator=Diagnostické centrum AGEL Hlohovec s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="DIGI SLOVAKIA, s.r.o."] {
+	throwWarning: "operator: firma „DIGI SLOVAKIA, s.r.o.“ (IČO 35701722) podľa registra zanikla 2026-09-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="D&P Cars s.r.o."] {
+	throwWarning: "operator: firma (IČO 50532286) sa v registri teraz volá „D&P cars & BuildStav s.r.o.“";
+	fixAdd: "operator=D&P cars & BuildStav s.r.o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="DUBAI CLINIC s.r.o."] {
+	throwWarning: "operator: firma (IČO 46349499) sa v registri premenovala na „BolDent s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Dynasty group a. s."] {
+	throwWarning: "operator: firma (IČO 50081381) sa v registri premenovala na „DG a.s.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="eD´system Slovakia, s. r. o."] {
+	throwWarning: "operator: firma „eD´system Slovakia, s. r. o.“ (IČO 36413658) podľa registra zanikla 2025-11-07 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Egel Real s.r.o."] {
+	throwWarning: "operator: firma (IČO 46866001) sa v registri premenovala na „Resort Hlboké s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ELITE Barber PN, s. r. o."] {
+	throwWarning: "operator: firma (IČO 50910591) sa v registri teraz volá „ELITE Barber TN s. r. o.“";
+	fixAdd: "operator=ELITE Barber TN s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Emre Kebab s. r. o."] {
+	throwWarning: "operator: firma (IČO 35918977) sa v registri premenovala na „Leglanges, s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="EMU projekt, s.r.o."] {
+	throwWarning: "operator: firma „EMU projekt, s.r.o.“ (IČO 36805963) podľa registra zanikla 2017-12-02 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ENERGETICKÉ STROJÁRNE KOŠICE s.r.o."] {
+	throwWarning: "operator: firma (IČO 36175099) sa v registri teraz volá „ENERGETICKÉ STROJÁRNE s.r.o.“";
+	fixAdd: "operator=ENERGETICKÉ STROJÁRNE s.r.o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ENERGY DISTRIBUTION, s. r. o"] {
+	throwWarning: "operator: firma (IČO 47608919) sa v registri premenovala na „Veolia Distribúcia Slovensko, a. s.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Eso, spol. s r.o."] {
+	throwWarning: "operator: firma „Eso, spol. s r.o.“ (IČO 31635512) podľa registra zanikla 2009-03-12 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="EUROSOFT, s.r.o."] {
+	throwWarning: "operator: firma (IČO 36205338) sa v registri premenovala na „Xolution s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="EURO TRADE, s.r.o."] {
+	throwWarning: "operator: firma „EURO TRADE, s.r.o.“ (IČO 36637238) podľa registra zanikla 2018-02-09 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Everest družstvo"] {
+	throwWarning: "operator: firma „Everest družstvo“ (IČO 36666378) podľa registra zanikla 2015-06-05 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Faurecia Slovakia, s.r.o."] {
+	throwWarning: "operator: firma „Faurecia Slovakia, s.r.o.“ (IČO 35883294) podľa registra zanikla 2016-06-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="FĖNIX 11 s.r.o."] {
+	throwWarning: "operator: firma (IČO 44023791) sa v registri premenovala na „U Majerníkovcov s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="FERRO CORE, a.s."] {
+	throwWarning: "operator: firma (IČO 45680949) je podľa registra „FERRO CORE, a. s. v likvidácii“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Floriánska Royal s.r.o."] {
+	throwWarning: "operator: firma (IČO 36853917) je podľa registra „FLORIÁNSKA ROYAL s.r.o. v konkurze“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Floriánska s.r.o."] {
+	throwWarning: "operator: firma (IČO 56980663) sa v registri premenovala na „Fialková s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="FollowBB s.r.o."] {
+	throwWarning: "operator: firma (IČO 53777743) sa v registri teraz volá „FollowThe s. r. o.“";
+	fixAdd: "operator=FollowThe s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="GAMBERO s.r.o."] {
+	throwWarning: "operator: firma „GAMBERO s.r.o.“ (IČO 36375365) podľa registra zanikla 2008-08-02 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="GAS product & services a.s."] {
+	throwWarning: "operator: firma (IČO 46662073) sa v registri premenovala na „Batcha company v. o. s.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Gastro Art s. r. o."] {
+	throwWarning: "operator: firma „Gastro Art s. r. o.“ (IČO 47998458) podľa registra zanikla 2026-06-12 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="GASTRONOMY Group s.r.o."] {
+	throwWarning: "operator: firma „GASTRONOMY Group s.r.o.“ (IČO 46356479) podľa registra zanikla 2017-11-07 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Gazdovský dvor Branovo, s.r.o."] {
+	throwWarning: "operator: firma „Gazdovský dvor Branovo, s.r.o.“ (IČO 47363517) podľa registra zanikla 2015-01-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="GEMINI INVESTMENTS s.r.o."] {
+	throwWarning: "operator: firma „GEMINI INVESTMENTS s.r.o.“ (IČO 50239449) podľa registra zanikla 2025-02-28 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Generali Poisťovňa, a.s."] {
+	throwWarning: "operator: firma „Generali Poisťovňa, a.s.“ (IČO 35709332) podľa registra zanikla 2022-11-24 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Gleistein Slovakia s.r.o."] {
+	throwWarning: "operator: firma (IČO 36298506) sa v registri teraz volá „Gleistein s.r.o.“";
+	fixAdd: "operator=Gleistein s.r.o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Global Energy Services, s.r.o."] {
+	throwWarning: "operator: firma (IČO 46301127) sa v registri teraz volá „green energy services, s.r.o.“";
+	fixAdd: "operator=green energy services, s.r.o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="GOLF INTERNATIONAL s.r.o."] {
+	throwWarning: "operator: firma (IČO 36454761) sa v registri teraz volá „GOLF INTER s. r. o.“";
+	fixAdd: "operator=GOLF INTER s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Good Car Service, s. r. o."] {
+	throwWarning: "operator: firma (IČO 46756914) sa v registri premenovala na „Shigenobu - Tablet, s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Good Car Service s.r.o."] {
+	throwWarning: "operator: firma (IČO 46756914) sa v registri premenovala na „Shigenobu - Tablet, s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="GREF Košice, s.r.o."] {
+	throwWarning: "operator: firma (IČO 50728679) sa v registri premenovala na „Na Baránku s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Groupama poisťovňa a. s."] {
+	throwWarning: "operator: firma „Groupama poisťovňa a. s.“ (IČO 35862131) podľa registra zanikla 2014-10-21 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="GRYF s.r.o."] {
+	throwWarning: "operator: firma „GRYF s.r.o.“ (IČO 36379719) podľa registra zanikla 2017-07-07 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Hagard:Hal, spol. s r.o."] {
+	throwWarning: "operator: firma „Hagard:Hal, spol. s r.o.“ (IČO 17641527) podľa registra zanikla 1996-08-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="HÁJENKA, spol. s r.o."] {
+	throwWarning: "operator: firma (IČO 36379409) sa v registri premenovala na „CERO group, s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="HASHIM, s.r.o."] {
+	throwWarning: "operator: firma (IČO 47907096) sa v registri premenovala na „M-Gee, s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Hechter Slovakia.sk, s.r.o."] {
+	throwWarning: "operator: firma „Hechter Slovakia.sk, s.r.o.“ (IČO 50415689) podľa registra zanikla 2022-07-12 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="HEDAK a.s."] {
+	throwWarning: "operator: firma (IČO 35769971) sa v registri teraz volá „HEDAK, s.r.o.“";
+	fixAdd: "operator=HEDAK, s.r.o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="HEVOLTA Slovakia s.r.o."] {
+	throwWarning: "operator: firma „HEVOLTA Slovakia s.r.o.“ (IČO 52900223) podľa registra zanikla 2026-03-31 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="HODAS GROUP s.r.o."] {
+	throwWarning: "operator: firma (IČO 56799446) sa v registri teraz volá „HDAS GR s. r. o.“";
+	fixAdd: "operator=HDAS GR s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="HOMS s.r.o."] {
+	throwWarning: "operator: firma (IČO 47177004) sa v registri premenovala na „Homes foods s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Hoss Corp,a.s."] {
+	throwWarning: "operator: firma (IČO 36833355) sa v registri premenovala na „PINKBAY, a. s.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Hotel Mamas s.r.o."] {
+	throwWarning: "operator: firma (IČO 47221721) sa v registri teraz volá „HOTEL MAMAS a.s.“";
+	fixAdd: "operator=HOTEL MAMAS a.s.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Hráč, s.r.o."] {
+	throwWarning: "operator: firma „Hráč, s.r.o.“ (IČO 36215775) podľa registra zanikla 2015-12-30 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Hravá škôlka s.r.o."] {
+	throwWarning: "operator: firma (IČO 47802278) sa v registri premenovala na „Lerni s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="hula Shop, s.r.o."] {
+	throwWarning: "operator: firma „hula Shop, s.r.o.“ (IČO 35897091) podľa registra zanikla 2021-11-23 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="iGuru s. r. o."] {
+	throwWarning: "operator: firma (IČO 52347940) sa v registri premenovala na „Správa pohľadávok 2019 - 2026 s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="INDIGO Infra Slovakia, s.r.o."] {
+	throwWarning: "operator: firma (IČO 35844256) sa v registri premenovala na „Saba Parking SK s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="iQservis s.r.o."] {
+	throwWarning: "operator: firma (IČO 50606018) sa v registri premenovala na „ALLIN Group s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Iveta Liďáková s.r.o."] {
+	throwWarning: "operator: firma (IČO 53199227) sa v registri teraz volá „Iveta Mateičková s. r. o.“";
+	fixAdd: "operator=Iveta Mateičková s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="JAMESO s.r.o."] {
+	throwWarning: "operator: firma „JAMESO s.r.o.“ (IČO 48062880) podľa registra zanikla 2025-08-28 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="JORDAN SLOVAK TRADE CENTER s.r.o."] {
+	throwWarning: "operator: firma „JORDAN SLOVAK TRADE CENTER s.r.o.“ (IČO 36356905) podľa registra zanikla 2026-09-10 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="JRC SK s.r.o."] {
+	throwWarning: "operator: firma (IČO 46818995) sa v registri premenovala na „Smarty SK s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="JT FERKO s.r.o."] {
+	throwWarning: "operator: firma (IČO 50882961) je podľa registra „JT FERKO s. r. o. v reštrukturalizácii“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="KAMEŇOLOMY, s.r.o."] {
+	throwWarning: "operator: firma „KAMEŇOLOMY, s.r.o.“ (IČO 34121358) podľa registra zanikla 2019-11-13 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Karmen s.r.o."] {
+	throwWarning: "operator: firma „Karmen s.r.o.“ (IČO 46771719) podľa registra zanikla 2016-11-03 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="KARTAGO tours, a.s."] {
+	throwWarning: "operator: firma (IČO 31371205) sa v registri premenovala na „DERTOUR SK a. s.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="KESKO MOBILE s.r.o."] {
+	throwWarning: "operator: firma (IČO 50139363) je podľa registra „KESKO MOBILE s.r.o. v likvidácii“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="KLER, s.r.o."] {
+	throwWarning: "operator: firma „KLER, s.r.o.“ (IČO 51954745) podľa registra zanikla 2024-07-24 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Klimapro Slovakia, s.r.o."] {
+	throwWarning: "operator: firma (IČO 54639972) sa v registri premenovala na „Baltrio, s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="KLIMA TREND, spol. s r.o."] {
+	throwWarning: "operator: firma (IČO 36519901) sa v registri teraz volá „KLIMAK SERVICE, s.r.o.“";
+	fixAdd: "operator=KLIMAK SERVICE, s.r.o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="KLONDAJK,s.r.o."] {
+	throwWarning: "operator: firma (IČO 46719997) sa v registri premenovala na „KONCERTY SK-CZ s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Kontakt n.o."] {
+	throwWarning: "operator: firma (IČO 45736430) je podľa registra „\"Kontakt\", n.o. v likvidácii“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="KOŠICE:DNES MEDIA, a.s."] {
+	throwWarning: "operator: firma „KOŠICE:DNES MEDIA, a.s.“ (IČO 43890270) podľa registra zanikla 2025-02-12 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="KRM Retail (Slovakia), s.r.o."] {
+	throwWarning: "operator: firma (IČO 46433678) sa v registri teraz volá „ECCO Retail (Slovakia) s. r. o.“";
+	fixAdd: "operator=ECCO Retail (Slovakia) s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Krotuchen s.r.o."] {
+	throwWarning: "operator: firma (IČO 46560998) je podľa registra „Krotuchen s.r.o. v konkurze“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Kvetinová pohotovosť - Snake Dojo s.r.o."] {
+	throwWarning: "operator: firma „Kvetinová pohotovosť - Snake Dojo s.r.o.“ (IČO 47450801) podľa registra zanikla 2026-06-04 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="LafargeHolcim European Business Services s.r.o."] {
+	throwWarning: "operator: firma (IČO 47448024) sa v registri teraz volá „Holcim European Business Services s.r.o.“";
+	fixAdd: "operator=Holcim European Business Services s.r.o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="LB SERVIS SK s.r.o."] {
+	throwWarning: "operator: firma (IČO 35970961) sa v registri premenovala na „FG SERVIS GROUP s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Lekáreň Alpina, spol. s r.o."] {
+	throwWarning: "operator: firma (IČO 31621821) sa v registri premenovala na „Minuit, s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Lekarenrondo, s.r.o."] {
+	throwWarning: "operator: firma „Lekarenrondo, s.r.o.“ (IČO 50121383) podľa registra zanikla 2024-08-03 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Le Miam, Patisserie francaise s.r.o."] {
+	throwWarning: "operator: firma (IČO 51079151) sa v registri premenovala na „Barbora and Yoann s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Letisko Sliač a.s."] {
+	throwWarning: "operator: firma (IČO 36633283) je podľa registra „Letisko Sliač, a.s. „v likvidácii““ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Lidl Slovenská republika v.o.s."] {
+	throwWarning: "operator: firma (IČO 35793783) sa v registri teraz volá „Lidl Slovenská republika, s.r.o.“";
+	fixAdd: "operator=Lidl Slovenská republika, s.r.o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Lidl Slovenská republika, v.o.s."] {
+	throwWarning: "operator: firma (IČO 35793783) sa v registri teraz volá „Lidl Slovenská republika, s.r.o.“";
+	fixAdd: "operator=Lidl Slovenská republika, s.r.o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Lidl Slovenská republika, v.o.s"] {
+	throwWarning: "operator: firma (IČO 35793783) sa v registri teraz volá „Lidl Slovenská republika, s.r.o.“";
+	fixAdd: "operator=Lidl Slovenská republika, s.r.o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Live your life, s. r. o."] {
+	throwWarning: "operator: firma (IČO 46611428) sa v registri teraz volá „life is yours s.r.o.“";
+	fixAdd: "operator=life is yours s.r.o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Löffler & Löffler, s.r.o."] {
+	throwWarning: "operator: firma (IČO 44417292) sa v registri premenovala na „Krabičku-yem s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Logos Translate s.r.o."] {
+	throwWarning: "operator: firma (IČO 56671661) sa v registri premenovala na „the branch.sk s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Lucky Club, s.r.o."] {
+	throwWarning: "operator: firma „Lucky Club, s.r.o.“ (IČO 36486426) podľa registra zanikla 2024-04-10 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Ľudová jedáleň s.r.o."] {
+	throwWarning: "operator: firma „Ľudová jedáleň s.r.o.“ (IČO 31635695) podľa registra zanikla 2011-06-17 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="LUXURY DESIGN, s.r.o."] {
+	throwWarning: "operator: firma „LUXURY DESIGN, s.r.o.“ (IČO 44357851) podľa registra zanikla 2025-06-20 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="MALINA potraviny, s.r.o."] {
+	throwWarning: "operator: firma (IČO 54827248) sa v registri premenovala na „Raspberry food holding s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="MANPOWER SLOVENSKO s.r.o"] {
+	throwWarning: "operator: firma „MANPOWER SLOVENSKO s.r.o“ (IČO 35858486) podľa registra zanikla 2016-03-03 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Marmad, s. r. o."] {
+	throwWarning: "operator: firma (IČO 44133715) sa v registri teraz volá „ClasusMarmad s. r. o.“";
+	fixAdd: "operator=ClasusMarmad s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="MartinDevelopment, s. r. o."] {
+	throwWarning: "operator: firma (IČO 48214302) sa v registri premenovala na „R.E.M.D. s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="MARVYL TRADE s.r.o."] {
+	throwWarning: "operator: firma (IČO 52271439) je podľa registra „MARVYL TRADE s.r.o. v konkurze“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="MASTAB HOTELs s.r.o."] {
+	throwWarning: "operator: firma (IČO 50209361) sa v registri teraz volá „MNT Hotels s. r. o.“";
+	fixAdd: "operator=MNT Hotels s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Medirex, a.s."] {
+	throwWarning: "operator: firma (IČO 35766450) sa v registri teraz volá „Medirex s. r. o.“";
+	fixAdd: "operator=Medirex s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Medusa Restaurants, s.r.o."] {
+	throwWarning: "operator: firma (IČO 35849592) sa v registri teraz volá „Medusa Restaurants, a.s.“";
+	fixAdd: "operator=Medusa Restaurants, a.s.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="MESTSKÁ ČOV, spol. s r.o."] {
+	throwWarning: "operator: firma „MESTSKÁ ČOV, spol. s r.o.“ (IČO 34132031) podľa registra zanikla 2021-01-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Mestská krytá plaváreň s.r.o."] {
+	throwWarning: "operator: firma (IČO 46931317) sa v registri premenovala na „Správa športových zariadení mesta Žilina, s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Mestská krytá plaváreň, s.r.o."] {
+	throwWarning: "operator: firma (IČO 46931317) sa v registri premenovala na „Správa športových zariadení mesta Žilina, s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="M.I.A. studio s.r.o."] {
+	throwWarning: "operator: firma (IČO 48264318) sa v registri premenovala na „INAK SK s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="MID Property Management, s.r.o."] {
+	throwWarning: "operator: firma „MID Property Management, s.r.o.“ (IČO 44146370) podľa registra zanikla 2021-04-20 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="MIKOSTAR spol.s.r.o."] {
+	throwWarning: "operator: firma (IČO 50317814) sa v registri premenovala na „EWO innovation technology, s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="MK TOUR, s.r.o."] {
+	throwWarning: "operator: firma (IČO 36415626) sa v registri premenovala na „13 TATRY Invest a. s.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="MK-trans, s.r.o."] {
+	throwWarning: "operator: firma „MK-trans, s.r.o.“ (IČO 47342668) podľa registra zanikla 2025-03-20 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Motor - Car Humenné, spol. s r.o."] {
+	throwWarning: "operator: firma (IČO 44040148) sa v registri premenovala na „Trebišovský Auto HE s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Motor-Car Trenčín, s.r.o."] {
+	throwWarning: "operator: firma (IČO 34097236) sa v registri teraz volá „MB Trenčín, s.r.o.“";
+	fixAdd: "operator=MB Trenčín, s.r.o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="MPG trade, s. r. o."] {
+	throwWarning: "operator: firma (IČO 53215516) sa v registri premenovala na „Shurn - MPG s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="MTBIKER.shop s.r.o."] {
+	throwWarning: "operator: firma (IČO 52770222) sa v registri premenovala na „MTBIKER community s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="MTK s.r.o."] {
+	throwWarning: "operator: firma „MTK s.r.o.“ (IČO 36305472) podľa registra zanikla 2015-12-30 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Multi.Co s.r.o."] {
+	throwWarning: "operator: firma (IČO 55957293) sa v registri premenovala na „Softium s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="MY & MI spol. s r.o."] {
+	throwWarning: "operator: firma (IČO 31345671) sa v registri teraz volá „MY & MI s. r. o.“";
+	fixAdd: "operator=MY & MI s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Napojaky s.r.o."] {
+	throwWarning: "operator: firma „Napojaky s.r.o.“ (IČO 47336277) podľa registra zanikla 2023-12-19 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="NASALY,s.r.o."] {
+	throwWarning: "operator: firma (IČO 46545735) sa v registri premenovala na „RIGG RENT s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Nektar plus s.r.o."] {
+	throwWarning: "operator: firma (IČO 44924186) sa v registri teraz volá „NEKTAR s. r. o.“";
+	fixAdd: "operator=NEKTAR s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="NESS Slovensko a.s."] {
+	throwWarning: "operator: firma (IČO 00603783) sa v registri premenovala na „NEOXX a. s.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Notino, s.r.o."] {
+	throwWarning: "operator: firma „Notino, s.r.o.“ (IČO 50823345) podľa registra zanikla 2019-03-26 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="NWNS Unlimited s.r.o."] {
+	throwWarning: "operator: firma (IČO 48212377) sa v registri premenovala na „CeLiga & Partners s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Obchod s palivami, s.r.o."] {
+	throwWarning: "operator: firma „Obchod s palivami, s.r.o.“ (IČO 36400467) podľa registra zanikla 2026-09-10 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Občianske združenie ZMena"] {
+	throwWarning: "operator: firma (IČO 42121281) sa v registri premenovala na „VERMED, oz“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Obecný podnik služieb Betliar, s.r.o."] {
+	throwWarning: "operator: firma (IČO 52616771) sa v registri teraz volá „Obecný podnik služieb Betliar, s.r.o. ,,registrovaný sociálny podnik\"“";
+	fixAdd: "operator=Obecný podnik služieb Betliar, s.r.o. ,,registrovaný sociálny podnik\"";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Opálové bane Libanka, s.r.o."] {
+	throwWarning: "operator: firma (IČO 45571503) sa v registri premenovala na „Slovenské opálové bane, s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Oresi Slovakia s.r.o."] {
+	throwWarning: "operator: firma (IČO 44852550) je podľa registra „Oresi Slovakia s. r. o. v konkurze“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="O.SERVIS s.r.o."] {
+	throwWarning: "operator: firma „O.SERVIS s.r.o.“ (IČO 36706906) podľa registra zanikla 2023-10-14 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="OXALIS, spol. s.r.o."] {
+	throwWarning: "operator: firma „OXALIS, spol. s.r.o.“ (IČO 31444695) podľa registra zanikla 2004-02-27 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="OZ Černovský chotár"] {
+	throwWarning: "operator: firma (IČO 42387272) sa v registri teraz volá „\"Černovský chotár\"“";
+	fixAdd: "operator=\"Černovský chotár\"";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="OZ Jasličky pre detičky"] {
+	throwWarning: "operator: firma (IČO 42325706) sa v registri premenovala na „OZ Miestna občianska iniciatíva Slovenská rodina“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="OZ Otvor Dvor"] {
+	throwWarning: "operator: firma (IČO 42252407) sa v registri teraz volá „OTVOR DVOR“";
+	fixAdd: "operator=OTVOR DVOR";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Pálffyovský kaštieľ, a.s."] {
+	throwWarning: "operator: firma (IČO 46818481) sa v registri premenovala na „PALK, a. s.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="PartyDeko s.r.o."] {
+	throwWarning: "operator: firma „PartyDeko s.r.o.“ (IČO 50014277) podľa registra zanikla 2023-11-07 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Partymaker 2 s.r.o."] {
+	throwWarning: "operator: firma (IČO 47870125) sa v registri teraz volá „Partymaker Group a. s.“";
+	fixAdd: "operator=Partymaker Group a. s.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="PEMAS plus spol. s r.o."] {
+	throwWarning: "operator: firma (IČO 35694254) sa v registri premenovala na „Teta drogérie SR s. r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Penguin Slovakia s.r.o."] {
+	throwWarning: "operator: firma „Penguin Slovakia s.r.o.“ (IČO 36210145) podľa registra zanikla 2025-02-15 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Penta Real Estate, s. r. o."] {
+	throwWarning: "operator: firma (IČO 51284502) sa v registri teraz volá „Penta Real Estate, a. s.“";
+	fixAdd: "operator=Penta Real Estate, a. s.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="P E R E X, a. s."] {
+	throwWarning: "operator: firma „P E R E X, a. s.“ (IČO 00685313) podľa registra zanikla 2021-04-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Perix s.r.o."] {
+	throwWarning: "operator: firma „Perix s.r.o.“ (IČO 34113495) podľa registra zanikla 2023-02-17 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="PERIX, s.r.o."] {
+	throwWarning: "operator: firma „PERIX, s.r.o.“ (IČO 34113495) podľa registra zanikla 2023-02-17 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Piskacietricka.sk s.r.o."] {
+	throwWarning: "operator: firma (IČO 48093181) sa v registri premenovala na „November Brands, s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Pivovar Corvus s.r.o."] {
+	throwWarning: "operator: firma (IČO 51253003) sa v registri premenovala na „United Craft Brewery s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Poliklinika Centrum s.r.o."] {
+	throwWarning: "operator: firma „Poliklinika Centrum s.r.o.“ (IČO 31710255) podľa registra zanikla 2023-10-31 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Poľnohospodárske družstvo Čečejovce"] {
+	throwWarning: "operator: firma „Poľnohospodárske družstvo Čečejovce“ (IČO 00193607) podľa registra zanikla 1997-07-11 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Poľnohospodárske družstvo Popudinské Močidľany"] {
+	throwWarning: "operator: firma (IČO 00203564) sa v registri teraz volá „PD Popudinské Močidľany, družstvo“";
+	fixAdd: "operator=PD Popudinské Močidľany, družstvo";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Poľnonákup Hont a.s."] {
+	throwWarning: "operator: firma „Poľnonákup Hont a.s.“ (IČO 31562345) podľa registra zanikla 2015-12-11 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Primary VetCare s.r.o."] {
+	throwWarning: "operator: firma „Primary VetCare s.r.o.“ (IČO 53262701) podľa registra zanikla 2023-05-27 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Privatbanka, a. s."] {
+	throwWarning: "operator: firma (IČO 31634419) sa v registri teraz volá „Penta Bank, a. s.“";
+	fixAdd: "operator=Penta Bank, a. s.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Prodigus s.r.o"] {
+	throwWarning: "operator: firma (IČO 44806558) sa v registri premenovala na „Plavas s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Pumpa SK s.r.o."] {
+	throwWarning: "operator: firma (IČO 52252256) je podľa registra „Pumpa SK s.r.o. v konkurze“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Pumpa SK, s.r.o."] {
+	throwWarning: "operator: firma (IČO 52252256) je podľa registra „Pumpa SK s.r.o. v konkurze“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="RADNIČNÁ s.r.o."] {
+	throwWarning: "operator: firma „RADNIČNÁ s.r.o.“ (IČO 44409397) podľa registra zanikla 2026-10-20 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Ramen Ramen s.r.o."] {
+	throwWarning: "operator: firma (IČO 53942141) sa v registri premenovala na „Adonato45 s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Ranila s.r.o."] {
+	throwWarning: "operator: firma (IČO 46927743) sa v registri premenovala na „KBS-CAR s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="RFF s.r.o."] {
+	throwWarning: "operator: firma (IČO 47763841) je podľa registra „RFF s. r. o. v likvidácii“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Richman.obchodna s.r.o."] {
+	throwWarning: "operator: firma (IČO 53393198) sa v registri premenovala na „Forsyne s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="RK ILAVSKÁ, spol. s r.o."] {
+	throwWarning: "operator: firma (IČO 50502069) sa v registri premenovala na „ILAVSKI & partners s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="SAUNA - FÜRST spol. s r.o."] {
+	throwWarning: "operator: firma „SAUNA - FÜRST spol. s r.o.“ (IČO 35705647) podľa registra zanikla 2023-06-29 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Schenker s.r.o."] {
+	throwWarning: "operator: firma (IČO 31327222) sa v registri premenovala na „DSV Road s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="SCONTO Development s.r.o."] {
+	throwWarning: "operator: firma „SCONTO Development s.r.o.“ (IČO 44343477) podľa registra zanikla 2023-01-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="SEMMELROCK STEIN + DESIGN Dlažby s.r.o."] {
+	throwWarning: "operator: firma (IČO 35703601) sa v registri teraz volá „Semmelrock s. r. o.“";
+	fixAdd: "operator=Semmelrock s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Senior dom, n.o."] {
+	throwWarning: "operator: firma „Senior dom, n.o.“ (IČO 31257747) podľa registra zanikla 2018-08-07 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Šepex s.r.o."] {
+	throwWarning: "operator: firma „Šepex s.r.o.“ (IČO 45301573) podľa registra zanikla 2020-09-04 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="S H R I s.r.o."] {
+	throwWarning: "operator: firma (IČO 51327503) sa v registri premenovala na „Leglongese trade, s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Sigmanit s. r. o."] {
+	throwWarning: "operator: firma (IČO 54961769) sa v registri premenovala na „Citadel s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="sisi shop s.r.o."] {
+	throwWarning: "operator: firma (IČO 54204071) sa v registri premenovala na „Macaberu - shop, s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Škoda Classic Cars s.r.o."] {
+	throwWarning: "operator: firma (IČO 45577528) sa v registri premenovala na „Financial Property s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="SLOVDEKRA s.r.o."] {
+	throwWarning: "operator: firma (IČO 31324797) sa v registri premenovala na „DEKRA Slovensko s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="SLOVKLIMA DEIMOS, s.r.o."] {
+	throwWarning: "operator: firma „SLOVKLIMA DEIMOS, s.r.o.“ (IČO 36527726) podľa registra zanikla 2022-12-15 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="SLOVSKAL, s. r. o."] {
+	throwWarning: "operator: firma „SLOVSKAL, s. r. o.“ (IČO 34112758) podľa registra zanikla 2026-01-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Slovunit R71 s.r.o."] {
+	throwWarning: "operator: firma (IČO 46251472) sa v registri premenovala na „909 SLIAČSKA 1E s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Smart Business Group, s.r.o."] {
+	throwWarning: "operator: firma (IČO 46933981) sa v registri premenovala na „StayCare Group s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Smith Holding s.r.o."] {
+	throwWarning: "operator: firma „Smith Holding s.r.o.“ (IČO 53450477) podľa registra zanikla 2026-10-17 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Solitario s.r.o."] {
+	throwWarning: "operator: firma (IČO 51220822) sa v registri premenovala na „Magebere - Sun s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Speko spol s r.o."] {
+	throwWarning: "operator: firma „Speko spol s r.o.“ (IČO 34131175) podľa registra zanikla 2014-11-27 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ŠPORT PROFESIONÁL s.r.o."] {
+	throwWarning: "operator: firma „ŠPORT PROFESIONÁL s.r.o.“ (IČO 36207535) podľa registra zanikla 2026-08-11 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="SPORT und FREIZEIT, spol. s r. o."] {
+	throwWarning: "operator: firma (IČO 31341616) je podľa registra „SPORT und FREIZEIT, spol. s r. o. v likvidácii“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Sport Vision Slovakia s.r.o."] {
+	throwWarning: "operator: firma (IČO 36661856) sa v registri premenovala na „BDS SPORT SK s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="STAGALA s.r.o."] {
+	throwWarning: "operator: firma „STAGALA s.r.o.“ (IČO 46540091) podľa registra zanikla 2026-07-10 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Stefani Vencel Esthetic Beauty, s.r.o."] {
+	throwWarning: "operator: firma (IČO 51482452) sa v registri premenovala na „Krasa na dosah s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Stradivarius Slovakia, s.r.o."] {
+	throwWarning: "operator: firma „Stradivarius Slovakia, s.r.o.“ (IČO 36779733) podľa registra zanikla 2021-02-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="STUDIO MODERNA s.r.o."] {
+	throwWarning: "operator: firma (IČO 35709596) je podľa registra „STUDIO MODERNA s.r.o. v konkurze“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Štúdio pohybu BUBEMA, s. r. o."] {
+	throwWarning: "operator: firma (IČO 50614509) sa v registri teraz volá „Štúdio BUBEMA s. r. o.“";
+	fixAdd: "operator=Štúdio BUBEMA s. r. o.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Štúr, s.r.o"] {
+	throwWarning: "operator: firma „Štúr, s.r.o“ (IČO 47728311) podľa registra zanikla 2018-03-21 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Sultan s.r.o."] {
+	throwWarning: "operator: firma (IČO 36358967) sa v registri premenovala na „Milk Production, s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Sven Creative, s.r.o."] {
+	throwWarning: "operator: firma „Sven Creative, s.r.o.“ (IČO 35969687) podľa registra zanikla 2023-01-17 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Tart cake studio s. r. o."] {
+	throwWarning: "operator: firma „Tart cake studio s. r. o.“ (IČO 53447964) podľa registra zanikla 2025-08-22 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="TASTY PARK s.r.o."] {
+	throwWarning: "operator: firma (IČO 52140954) sa v registri premenovala na „Serbia Gastro Group s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Tepláreň Košice, a.s."] {
+	throwWarning: "operator: firma (IČO 36211541) sa v registri teraz volá „MH Teplárenský holding, a.s.“";
+	fixAdd: "operator=MH Teplárenský holding, a.s.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="terraton, a.s."] {
+	throwWarning: "operator: firma „terraton, a.s.“ (IČO 36610909) podľa registra zanikla 2019-03-22 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Thalia, s.r.o."] {
+	throwWarning: "operator: firma „Thalia, s.r.o.“ (IČO 35761440) podľa registra zanikla 2026-10-23 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="THE RAZORS s.r.o."] {
+	throwWarning: "operator: firma (IČO 53168836) sa v registri premenovala na „mands s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="TMaOS s.r.o."] {
+	throwWarning: "operator: firma (IČO 51480891) sa v registri premenovala na „DEKEĽ s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="TnC VII, a.s."] {
+	throwWarning: "operator: firma (IČO 54297249) sa v registri premenovala na „NORDCITY Parkovací dom, a. s.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="TOMRA s.r.o. SK"] {
+	throwWarning: "operator: firma (IČO 35841958) je podľa registra „TOMRA s.r.o. SK v likvidácii“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Tona, s. r. o."] {
+	throwWarning: "operator: firma „Tona, s. r. o.“ (IČO 35832614) podľa registra zanikla 2014-04-09 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="TOP PELET, s. r. o."] {
+	throwWarning: "operator: firma (IČO 36739341) je podľa registra „TOP PELET, s.r.o., v konkurze“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Trenčianska vodohospodárska spoločnosť, a. s."] {
+	throwWarning: "operator: firma (IČO 36306410) je podľa registra „TVS TN, a.s. v konkurze“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Trenčianska vodohospodárska spoločnosť,a.s."] {
+	throwWarning: "operator: firma (IČO 36306410) je podľa registra „TVS TN, a.s. v konkurze“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="UNIQA poisťovňa, a.s."] {
+	throwWarning: "operator: firma „UNIQA poisťovňa, a.s.“ (IČO 00653501) podľa registra zanikla 2022-02-09 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="UPC BROADBAND SLOVAKIA, s.r.o."] {
+	throwWarning: "operator: firma „UPC BROADBAND SLOVAKIA, s.r.o.“ (IČO 35971967) podľa registra zanikla 2026-11-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="VanCity s.r.o."] {
+	throwWarning: "operator: firma (IČO 36727776) je podľa registra „VanCity s.r.o. v reštrukturalizácií“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Vetanimal Košice s.r.o."] {
+	throwWarning: "operator: firma „Vetanimal Košice s.r.o.“ (IČO 54609135) podľa registra zanikla 2026-06-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Vlčie hrdlo Business Park s.r.o."] {
+	throwWarning: "operator: firma (IČO 52504182) sa v registri premenovala na „Citysite Bratislava, Slovnaftská s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="VL MEDIA spol. s r.o."] {
+	throwWarning: "operator: firma (IČO 36376957) je podľa registra „VL MEDIA, spol. s r.o. v konkurze“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="VSH development a.s."] {
+	throwWarning: "operator: firma (IČO 31360521) sa v registri premenovala na „CTR Business center Košice a.s.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="wolfova s.r.o."] {
+	throwWarning: "operator: firma (IČO 56743904) sa v registri premenovala na „kofispot s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="WOODCOTE GROUP s.r.o."] {
+	throwWarning: "operator: firma (IČO 31364951) sa v registri teraz volá „WOODCOTE GROUP a.s.“";
+	fixAdd: "operator=WOODCOTE GROUP a.s.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Woodcote Group s.r.o."] {
+	throwWarning: "operator: firma (IČO 31364951) sa v registri teraz volá „WOODCOTE GROUP a.s.“";
+	fixAdd: "operator=WOODCOTE GROUP a.s.";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Woodcote Slovakia s.r.o."] {
+	throwWarning: "operator: firma (IČO 31404367) sa v registri premenovala na „SIS Systémy SK s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Yakuza Košice s.r.o."] {
+	throwWarning: "operator: firma (IČO 51172836) sa v registri premenovala na „LANDRY ONE s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Yasmin Restaurant s.r.o."] {
+	throwWarning: "operator: firma (IČO 35957697) sa v registri premenovala na „Hotel Yasmin s.r.o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="YIT Reding a.s."] {
+	throwWarning: "operator: firma (IČO 35718625) sa v registri premenovala na „YIT Slovakia a.s.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Yves Rocher Slovakia, s.r.o."] {
+	throwWarning: "operator: firma (IČO 45676518) sa v registri premenovala na „Roland Cosmetics Slovakia, s. r. o.“ – prevádzkovateľ sa asi zmenil, overiť na mieste";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ZEPTER SLOVAKIA spol. s r.o."] {
+	throwWarning: "operator: firma „ZEPTER SLOVAKIA spol. s r.o.“ (IČO 31323570) podľa registra zanikla 2022-01-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="zerotoxic s.r.o."] {
+	throwWarning: "operator: firma (IČO 54329663) je podľa registra „andran s. r. o. v likvidácii“ – overiť, či prevádzka ešte funguje";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="Zipp office park, s. r. o."] {
+	throwWarning: "operator: firma „Zipp office park, s. r. o.“ (IČO 51288508) podľa registra zanikla 2025-01-18 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
+*[operator="ZSE Energia a.s."] {
+	throwWarning: "operator: firma „ZSE Energia a.s.“ (IČO 36677281) podľa registra zanikla 2025-07-01 – overiť, kto prevádzku prevádzkuje teraz";
+	group: "Freemap: prevádzkovateľ";
+}
