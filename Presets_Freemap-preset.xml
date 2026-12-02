@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<presets author="Freemap Slovakia" baselanguage="sk" shortdescription="Freemap Slovakia" version="1.25_2026-03-29" description="Presets for Slovak mappers" sk.description="Predvoľby značenia pre slovenských maperov" icon="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsSAAALEgHS3X78AAACtElEQVR4nKXTe2jNDRzH8c/OdpzddIbMZdNm5Pz2w8zGenZ2hnPZGY9kzAyP28xkS6T8IRYbIZeS+yy3XB45h5kTfzChmRGPpZH8gZSYpydshRLt7Q+jnqKUPz5/ffu+/vn0EaDfyW89/xTIHzo00m+aK/2meTbPNA/4UlNnSgqXFPZLQJ5pNu4e0Z1Atgg4xe5R0cwf1q9ZUnwXZPkfMGlBbuW8WRnPp8/JuulxZ25ZNzyOy0Xi3QnxMSCero+gzi3KHNG70hITR0uK+g5UFiTPDLhEw1QLoXyxf0wUR52RvNpnhZYCuD0eGnN4uqEXOzJsTE1Oxudw4DGMUFpCwkhtzrHfu1shuDAIQnb+q4mhab54/7fgwQx4Ug6famhrXk4wM4xQgpWG2Gg2pqbiNYxHWp3Z81lDYTc+nhkM/xTCgznQWszr834+nOrPnSUW7q81eHNAPK4WTXMtBF2iyesgzzSRzzA2bc2IIZQfzpvDBm07rby/MQNai6E+Fi454GYeXHPCpTSoT6KjJpb6CWLFiLh2eRZ6cirHxlNXJKizQeM4OGeHliI6jti5VWqh83I23CqA29OhuRCuTqTtYgVHs9Uuf7l/UPX4eFqXC073heYCaJkNL6robN9O67ax3CjpxuMqO//u6UvHMYMPocncXZnOnlG6J0ClE1OunhknHq6K4O3BHnyuz+FlrZMrpUlsz7JR/dcQDhb156QviqBLBHItbHTF4O6jiq9dSvYKb2Jo1x+2zqBLBF1ib5aVsjT72wHDBlzL+DOd0uopbA6Uc/z6GqoOLcZZ7ETSwG9AuKRISekJPSKXDoyzrZZUJmmaJG9KZsokd4m71rPQ0+Zb5MW3yIe7xL1MkvUbECbJIqmnpCRJDknDJSVL6i0ppusenjs7t5+kiK5Yfr6yHwznR/kCYKIipvPgBGIAAAAASUVORK5CYII=" xmlns="http://josm.openstreetmap.de/tagging-preset-1.0">
+<presets author="Freemap Slovakia" baselanguage="sk" shortdescription="Freemap Slovakia" version="1.26_2026-11-29" description="Presets for Slovak mappers" sk.description="Predvoľby značenia pre slovenských maperov" icon="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsSAAALEgHS3X78AAACtElEQVR4nKXTe2jNDRzH8c/OdpzddIbMZdNm5Pz2w8zGenZ2hnPZGY9kzAyP28xkS6T8IRYbIZeS+yy3XB45h5kTfzChmRGPpZH8gZSYpydshRLt7Q+jnqKUPz5/ffu+/vn0EaDfyW89/xTIHzo00m+aK/2meTbPNA/4UlNnSgqXFPZLQJ5pNu4e0Z1Atgg4xe5R0cwf1q9ZUnwXZPkfMGlBbuW8WRnPp8/JuulxZ25ZNzyOy0Xi3QnxMSCero+gzi3KHNG70hITR0uK+g5UFiTPDLhEw1QLoXyxf0wUR52RvNpnhZYCuD0eGnN4uqEXOzJsTE1Oxudw4DGMUFpCwkhtzrHfu1shuDAIQnb+q4mhab54/7fgwQx4Ug6famhrXk4wM4xQgpWG2Gg2pqbiNYxHWp3Z81lDYTc+nhkM/xTCgznQWszr834+nOrPnSUW7q81eHNAPK4WTXMtBF2iyesgzzSRzzA2bc2IIZQfzpvDBm07rby/MQNai6E+Fi454GYeXHPCpTSoT6KjJpb6CWLFiLh2eRZ6cirHxlNXJKizQeM4OGeHliI6jti5VWqh83I23CqA29OhuRCuTqTtYgVHs9Uuf7l/UPX4eFqXC073heYCaJkNL6robN9O67ax3CjpxuMqO//u6UvHMYMPocncXZnOnlG6J0ClE1OunhknHq6K4O3BHnyuz+FlrZMrpUlsz7JR/dcQDhb156QviqBLBHItbHTF4O6jiq9dSvYKb2Jo1x+2zqBLBF1ib5aVsjT72wHDBlzL+DOd0uopbA6Uc/z6GqoOLcZZ7ETSwG9AuKRISekJPSKXDoyzrZZUJmmaJG9KZsokd4m71rPQ0+Zb5MW3yIe7xL1MkvUbECbJIqmnpCRJDknDJSVL6i0ppusenjs7t5+kiK5Yfr6yHwznR/kCYKIipvPgBGIAAAAASUVORK5CYII=" xmlns="http://josm.openstreetmap.de/tagging-preset-1.0">
   <group icon="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsSAAALEgHS3X78AAACtElEQVR4nKXTe2jNDRzH8c/OdpzddIbMZdNm5Pz2w8zGenZ2hnPZGY9kzAyP28xkS6T8IRYbIZeS+yy3XB45h5kTfzChmRGPpZH8gZSYpydshRLt7Q+jnqKUPz5/ffu+/vn0EaDfyW89/xTIHzo00m+aK/2meTbPNA/4UlNnSgqXFPZLQJ5pNu4e0Z1Atgg4xe5R0cwf1q9ZUnwXZPkfMGlBbuW8WRnPp8/JuulxZ25ZNzyOy0Xi3QnxMSCero+gzi3KHNG70hITR0uK+g5UFiTPDLhEw1QLoXyxf0wUR52RvNpnhZYCuD0eGnN4uqEXOzJsTE1Oxudw4DGMUFpCwkhtzrHfu1shuDAIQnb+q4mhab54/7fgwQx4Ug6famhrXk4wM4xQgpWG2Gg2pqbiNYxHWp3Z81lDYTc+nhkM/xTCgznQWszr834+nOrPnSUW7q81eHNAPK4WTXMtBF2iyesgzzSRzzA2bc2IIZQfzpvDBm07rby/MQNai6E+Fi454GYeXHPCpTSoT6KjJpb6CWLFiLh2eRZ6cirHxlNXJKizQeM4OGeHliI6jti5VWqh83I23CqA29OhuRCuTqTtYgVHs9Uuf7l/UPX4eFqXC073heYCaJkNL6robN9O67ax3CjpxuMqO//u6UvHMYMPocncXZnOnlG6J0ClE1OunhknHq6K4O3BHnyuz+FlrZMrpUlsz7JR/dcQDhb156QviqBLBHItbHTF4O6jiq9dSvYKb2Jo1x+2zqBLBF1ib5aVsjT72wHDBlzL+DOd0uopbA6Uc/z6GqoOLcZZ7ETSwG9AuKRISekJPSKXDoyzrZZUJmmaJG9KZsokd4m71rPQ0+Zb5MW3yIe7xL1MkvUbECbJIqmnpCRJDknDJSVL6i0ppusenjs7t5+kiK5Yfr6yHwznR/kCYKIipvPgBGIAAAAASUVORK5CYII=" name="Freemap">
     <group icon="presets/service/parcel_locker.svg" name="Parcel Lockers" sk.name="Balíkomaty">
       <item icon="presets/service/parcel_locker.svg" name="Parcel locker" sk.name="Balíkomat (všeobecný)" type="node,closedway">
@@ -183,6 +183,69 @@
         <text default="" key="note" sk.text="Poznámka (web whitebikes, anglicky)" text="Note (whitebikes website)"/>
         <link href="https://whitebikes.info/command.php?action=map:markers" sk.text="Zoznam stojanov" text="List of stands"/>
         <link href="https://whitebikes.info/" sk.text="Web WhiteBikes (vyžaduje prihlásenie)" text="WhiteBikes website (requires login)"/>
+      </item>
+    </group>
+    <group name="Maximálna rýchlosť" en.name="Max speed" icon="presets/vehicle/restriction/maxspeed.svg">
+      <item name="V obci (50)" en.name="Urban (50)" icon="presets/vehicle/restriction/maxspeed.svg" type="way">
+        <label text="V obci: maxspeed=50, maxspeed:type=SK:urban"/>
+        <key key="maxspeed" value="50"/>
+        <key key="maxspeed:type" value="SK:urban"/>
+      </item>
+      <item name="Mimo obce (90)" en.name="Rural (90)" icon="presets/vehicle/restriction/maxspeed.svg" type="way">
+        <label text="Mimo obce: maxspeed=90, maxspeed:type=SK:rural"/>
+        <key key="maxspeed" value="90"/>
+        <key key="maxspeed:type" value="SK:rural"/>
+      </item>
+      <item name="Diaľnica / rýchlostná cesta (130)" en.name="Motorway / expressway (130)" icon="presets/vehicle/restriction/maxspeed.svg" type="way">
+        <label text="Diaľnica / rýchlostná cesta: maxspeed=130, maxspeed:type=SK:motorway, maxspeed:bus=100 (§ 16 ods. 2), minspeed=80 (§ 35 ods. 1)"/>
+        <key key="maxspeed" value="130"/>
+        <key key="maxspeed:type" value="SK:motorway"/>
+        <key key="maxspeed:bus" value="100"/>
+        <key key="minspeed" value="80"/>
+      </item>
+      <item name="Zóna 20" en.name="Zone 20" icon="presets/vehicle/restriction/maxspeed.svg" type="way">
+        <label text="Zóna 20: maxspeed=20, maxspeed:type=SK:zone20"/>
+        <key key="maxspeed" value="20"/>
+        <key key="maxspeed:type" value="SK:zone20"/>
+      </item>
+      <item name="Zóna 30" en.name="Zone 30" icon="presets/vehicle/restriction/maxspeed.svg" type="way">
+        <label text="Zóna 30: maxspeed=30, maxspeed:type=SK:zone30"/>
+        <key key="maxspeed" value="30"/>
+        <key key="maxspeed:type" value="SK:zone30"/>
+      </item>
+      <item name="Zóna 40" en.name="Zone 40" icon="presets/vehicle/restriction/maxspeed.svg" type="way">
+        <label text="Zóna 40: maxspeed=40, maxspeed:type=SK:zone40"/>
+        <key key="maxspeed" value="40"/>
+        <key key="maxspeed:type" value="SK:zone40"/>
+      </item>
+      <item name="Obytná zóna (20)" en.name="Living street (20)" icon="presets/transport/way/way_living_street.svg" type="way">
+        <label text="Obytná zóna: maxspeed=20, maxspeed:type=SK:living_street"/>
+        <key key="maxspeed" value="20"/>
+        <key key="maxspeed:type" value="SK:living_street"/>
+      </item>
+      <item name="Pešia zóna (10)" en.name="Pedestrian zone (10)" icon="presets/transport/way/way_pedestrian.svg" type="way">
+        <label text="Pešia zóna: maxspeed=10, maxspeed:type=SK:pedestrian (§ 59 ods. 3 zák. 8/2009)"/>
+        <key key="maxspeed" value="10"/>
+        <key key="maxspeed:type" value="SK:pedestrian"/>
+      </item>
+      <item name="Školská zóna (20)" en.name="School zone (20)" icon="presets/vehicle/restriction/maxspeed.svg" type="way">
+        <label text="Školská zóna: maxspeed=20, maxspeed:type=SK:school_zone"/>
+        <key key="maxspeed" value="20"/>
+        <key key="maxspeed:type" value="SK:school_zone"/>
+      </item>
+      <item name="Bicyklová cesta (30)" en.name="Bicycle road (30)" icon="presets/vehicle/restriction/maxspeed.svg" type="way">
+        <label text="Bicyklová cesta (§ 59a): maxspeed=30, maxspeed:type=SK:bicycle_road"/>
+        <key key="maxspeed" value="30"/>
+        <key key="maxspeed:type" value="SK:bicycle_road"/>
+      </item>
+      <separator/>
+      <item name="Podľa značky / iná" en.name="By sign / other" icon="presets/vehicle/restriction/maxspeed.svg" type="way">
+        <label text="Maximálna rýchlosť"/>
+        <combo key="maxspeed" text="Max speed" sk.text="Max. rýchlosť (km/h)" values="5,10,15,20,30,40,50,60,70,80,90,100,110,130" editable="true" values_sort="false"/>
+        <combo key="maxspeed:type" text="Max speed type" sk.text="Typ obmedzenia" values="SK:urban,SK:rural,SK:motorway,SK:zone20,SK:zone30,SK:zone40,SK:zone50,SK:living_street,SK:pedestrian,SK:school_zone,SK:bicycle_road,sign,electronic_sign" display_values="V obci (50),Mimo obce (90),Diaľnica / rýchlostná cesta (130),Zóna 20,Zóna 30,Zóna 40,Zóna 50,Obytná zóna (20),Pešia zóna (10),Školská zóna (20),Bicyklová cesta (30),podľa dopravnej značky,premenná značka" default="sign" match="key" values_sort="false"/>
+        <space/>
+        <label text="Staršia alternatíva maxspeed:type je source:maxspeed – nepoužívať obe naraz."/>
+        <link href="https://wiki.openstreetmap.org/wiki/Key:maxspeed:type" text="Wiki: maxspeed:type"/>
       </item>
     </group>
     <group name="Lesné cesty">
